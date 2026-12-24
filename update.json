@@ -1,11 +1,11 @@
 {
   "android": {
-    "version": "8.7.7",
-    "versionCode": 85,
-    "url": "https://aka.doubaocdn.com/s/g9sklSioiV",
-    "sha256": "3408b52188e576ad0c488a39c50bc6d914f2a0b5ec11e8c9e33985ae26ded4f1",
+    "version": "8.7.8",
+    "versionCode": 86,
+    "url": "https://aka.doubaocdn.com/s/SYbhWbPK0s",
+    "sha256": "52ac24fa0a323658f1e0a88f7eae5fe8bbecc173924c32df9a09cf38543a26bb",
     "size": 29525956,
-    "notes": "v8.7.7（版本代码 85）国内官网入口版：① 官网按钮与设置/关于/内置提示改为国内可直接访问的 SeekOne 官方站点，不再依赖 github.io；② 检查更新新增 jsDelivr CDN 源，并保留 GitHub Pages / raw 回退，手机网络打不开 GitHub Pages 时仍能检测新版；③ 同步 v8.7.7 安装包。"
+    "notes": "v8.7.8（版本代码 86）国内官网入口版：① 官网按钮与设置/关于/内置提示改为国内可直接访问的 SeekOne 官方站点，不再依赖 github.io；② 检查更新支持 jsDelivr CDN 多源并自动选取最高版本，GitHub Pages / raw 回退，手机网络下更可靠；③ 同步 v8.7.8 安装包。"
   },
   "desktop": {
     "version": "2.6.2",
