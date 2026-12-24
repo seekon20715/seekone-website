@@ -6,11 +6,12 @@ SeekOne 个人 AI 工作台官方网站静态页，已通过 GitHub Pages 独立
 - 安卓 APK v8.6.0（versionCode 77，已签名）：https://aka.doubaocdn.com/s/05QVSOn0yy
 - 网页版（免安装）：https://ocnmrqaz6ch5.doubao.link/app/app_17mbzxt1mxr
 - 产品源码仓库（私有）：https://github.com/seekon20715/seekone
-- Release（APK / 网关包）：https://github.com/seekon20715/seekone/releases/tag/v8.6.0
+- Windows 桌面端 v2.6.2：https://aka.doubaocdn.com/s/tggChpgtCU
+- 说明：产品源码仓库为私有仓库，官网不提供其 Release 链接，所有公开下载统一走官网下载区与 CDN。
 
 ## 本仓库内容
 
-- `index.html`：官网单页（响应式、SEO 结构化数据、下载区、更新日志、FAQ、隐私与协议链接）
+- `index.html`：品牌官网单页（自包含、零外链图片；sticky 导航、Hero 产品演示、Bento 能力网格、四步工作流、深色安全合规区、下载区、FAQ、隐私政策/用户协议弹窗）
 - `update.json`：安卓端检查更新元信息（v8.6.0 / versionCode 77）
 - `SeekOne-iOS.mobileconfig`：iPhone / iPad 主屏幕 WebClip 配置
 - `robots.txt`、`sitemap.xml`、`CNAME`、`.nojekyll`
