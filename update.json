@@ -1,11 +1,11 @@
 {
   "android": {
-    "version": "9.1.0",
-    "versionCode": 91,
-    "url": "https://aka.doubaocdn.com/s/nsup6y9gyu",
-    "sha256": "8e1c8b3ca117921fd5470bf77584626299b12130cd2e50812bf5e0e4f11126b3",
-    "size": 26601186,
-    "notes": "v9.1.0（版本代码 91）Ultra 双端智能体版：① 「我的」新增 Ultra 双端智能体入口，手机与 Windows 电脑局域网配对后，一句话让 AI 真实操作电脑浏览器、截图、文件与安卓应用；② 手机端实时查看步骤、真实截图，审批覆盖文件/支付/Root 等危险操作，支持暂停/恢复/取消/一键停止；③ Windows 一体包内置本地协同中枢、Agent 与 AI 核心，仅复用现有智谱 API，数据本地运行；④ 修复智能体核心只空谈不动手的问题，加强执行提示、纠正重试与确定性兜底。"
+    "version": "9.1.1",
+    "versionCode": 92,
+    "url": "https://aka.doubaocdn.com/s/IXf6i9M8qf",
+    "sha256": "f2317de76863d1293455433aaa9c8bca5e68f785af18fcc814eff198de165be8",
+    "size": 26602130,
+    "notes": "v9.1.1（版本代码 92）能力直通版：① Windows 一体包内置 SeekOne AI 能力网关（本地运行、仅复用现有智谱 API）；② 「我的 → Ultra 双端智能体」配对电脑后新增「打开能力工作台」一键进入（无需手填地址），可使用高质量回答（任务识别、深度自适应、模糊需求只问一个关键问题并自动续接、多轮修改继承原目标）、深度研究（来源可信度/交叉验证/冲突）、多文件编程与自动修复、文档解析、图片、3D、长期记忆；③ 修复模型思考过程标签漏进正文、代码被截断却报通过、未执行却声称已验证/已生成、纯文字消息被误判为视觉任务等问题。"
   },
   "desktop": {
     "version": "2.6.2",
@@ -16,10 +16,10 @@
     "notes": "v2.6.2 在线更新版：新增 Windows 内置检查、下载、校验与安装流程；GitHub 暂停期间自动切换到可用官网源。便携包解压后运行 SeekOne.exe，安装版将在 Windows 本机重新打包后补充。"
   },
   "ultraWindows": {
-    "version": "9.1.0",
-    "url": "https://aka.doubaocdn.com/s/U3tBrbRY2S",
-    "sha256": "30a9f4b2423e01020cfe05e7b2b382b55805beffe8b87b383f30800212571c44",
-    "size": 211355492,
-    "notes": "Ultra 双端智能体 Windows 一体包 v9.1.0：便携 Python（Sync Hub + Agent Core）+ 自包含 Windows Agent（UI Automation + GDI + Playwright/本机 Edge），解压后双击「启动 SeekOne Ultra.bat」即可；首次填现有智谱 API Key，自动配对电脑并显示手机配对地址与 6 位配对码。"
+    "version": "9.1.1",
+    "url": "https://aka.doubaocdn.com/s/RjNE2OJ95N",
+    "sha256": "5405f447b6bf968ff607d5b6faec7dd826960c9d4eec593e739f7f4663061001",
+    "size": 211698462,
+    "notes": "Ultra 双端智能体 + AI 能力网关 Windows 一体包 v9.1.1：便携 Python（Sync Hub + Agent Core + AI 能力网关）+ 自包含 Windows Agent。解压后双击「启动 SeekOne Ultra.bat」，首次填现有智谱 API Key，自动启动 8787 协同中枢与 8788 能力网关，并显示手机配对地址与 6 位配对码；手机配对后点「打开能力工作台」即可使用研究/编程/文件/图片/3D/长期记忆。"
   }
 }
