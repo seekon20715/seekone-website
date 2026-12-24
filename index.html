@@ -380,6 +380,14 @@ footer{padding:64px 0 28px;border-top:1px solid var(--line-2);margin-top:48px}
   *,*::before,*::after{animation:none !important;transition:none !important;scroll-behavior:auto !important}
   .reveal{opacity:1;transform:none}
 }
+
+/* ===== Brand film ===== */
+.film-frame{position:relative;max-width:1040px;margin:0 auto;border-radius:26px;overflow:hidden;border:1px solid rgba(20,18,40,.08);box-shadow:0 44px 110px rgba(50,40,110,.20);background:#0b0b12}
+.film-frame video{display:block;width:100%;height:auto;background:#0b0b12}
+.film-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;margin-top:20px;font-size:14px;color:#7b7772}
+.film-meta a{color:#5b48ff;font-weight:700;text-decoration:none}
+@media(max-width:640px){.film-frame{border-radius:18px}.film-meta{font-size:13px}}
+
 </style>
 <noscript><style>.reveal{opacity:1 !important;transform:none !important}</style></noscript>
 </head>
@@ -393,6 +401,7 @@ footer{padding:64px 0 28px;border-top:1px solid var(--line-2);margin-top:48px}
       <span>SeekOne</span>
     </a>
     <nav class="nav-links" aria-label="主导航">
+      <a href="#film">品牌片</a>
       <a href="#features">能力</a>
       <a href="#flow">工作方式</a>
       <a href="#security">安全与隐私</a>
@@ -513,6 +522,27 @@ footer{padding:64px 0 28px;border-top:1px solid var(--line-2);margin-top:48px}
       <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg>本地优先 · 云同步可选</span>
       <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 14 9l5.5 2-5.5 2-2 5.5-2-5.5L4.5 11 10 9z"/></svg>三端同源</span>
       <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17l9-10"/></svg>免费使用 · 开箱即用</span>
+    </div>
+  </div>
+</section>
+
+
+<section class="sec" id="film" style="padding-top:26px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Brand Film</span>
+      <h2>看它真的在干活。</h2>
+      <p>48 秒品牌片：从一句话交代，到周报和表格直接产出。画面来自真实操作录屏。</p>
+    </div>
+    <div class="film-frame reveal">
+      <video controls preload="metadata" playsinline poster="promo/seekone-brand-poster.jpg">
+        <source src="promo/seekone-brand-1080p.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="film-meta reveal">
+      <span>1080p · 48 秒 · 真实录屏</span>
+      <a href="promo/seekone-demo.mp4" target="_blank" rel="noopener">下载竖屏版（抖音 / 视频号）</a>
+      <a href="https://github.com/seekon20715/seekone-website/releases/tag/v8.6.0" target="_blank" rel="noopener">GitHub Release</a>
     </div>
   </div>
 </section>

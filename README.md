@@ -8,7 +8,7 @@
 
 安卓 / Windows / 网页版 · 三端同源 · 免费下载使用
 
-[**官网下载**](https://seekon20715.github.io/seekone-website/) · [安卓 APK v8.6.0](https://aka.doubaocdn.com/s/05QVSOn0yy) · [GitHub Release](https://github.com/seekon20715/seekone-website/releases/tag/v8.6.0) · [31 秒演示视频](https://seekon20715.github.io/seekone-website/promo/seekone-demo.mp4) · [Windows v2.6.2](https://aka.doubaocdn.com/s/tggChpgtCU) · [在线网页版](https://ocnmrqaz6ch5.doubao.link/app/app_17mbzxt1xmr)
+[**官网下载**](https://seekon20715.github.io/seekone-website/) · [安卓 APK v8.6.0](https://aka.doubaocdn.com/s/05QVSOn0yy) · [GitHub Release](https://github.com/seekon20715/seekone-website/releases/tag/v8.6.0) · [品牌片 16:9 官网版](https://seekon20715.github.io/seekone-website/promo/seekone-brand-1080p.mp4) · [竖屏版 9:16](https://seekon20715.github.io/seekone-website/promo/seekone-demo.mp4) · [Windows v2.6.2](https://aka.doubaocdn.com/s/tggChpgtCU) · [在线网页版](https://ocnmrqaz6ch5.doubao.link/app/app_17mbzxt1xmr)
 
 </div>
 
