@@ -2,9 +2,9 @@
   "android": {
     "version": "8.7.9",
     "versionCode": 87,
-    "url": "https://aka.doubaocdn.com/s/ROQfDdaTDk",
-    "sha256": "81c10dc7cd5f7d9dcd7742f2bff7f1107ba3917b86f6c9d760bd6ea24f76eec8",
-    "size": 29531132,
+    "url": "https://aka.doubaocdn.com/s/Ep1RAw1TGi",
+    "sha256": "3de78f7ee7ad7b31f1e79527b74737e6581e46587c6235ae94bc4eadae035fb9",
+    "size": 29531128,
     "notes": "v8.7.9（版本代码 87）语音焕新版：① 输入栏 1:1 豆包式「按住说话」：左相机、中间按住说话、右键盘与加号，松手自动识别并发送，安卓与 iOS 网页版同步可用；② 修复实时语音无声音：停用已欠费的旧实时通道，改为自动断句的流式识别 + 连续对话 + 神经语音播报，安卓与 iOS 都能听到回复；③ 修复 iOS 网页版语音不可用与音频解锁问题，实时语音页不再被底部导航栏遮挡；④ 同步 v8.7.9 安装包。"
   },
   "desktop": {
