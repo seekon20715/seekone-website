@@ -8,7 +8,7 @@
 
 安卓 / Windows / 网页版 · 三端同源 · 免费下载使用
 
-[**官网下载**](https://seekon20715.github.io/seekone-website/) · [安卓 APK v8.7.0](https://aka.doubaocdn.com/s/5NMSmnnbDf) · [GitHub Release](https://github.com/seekon20715/seekone-website/releases/tag/v8.7.0) · [品牌片 16:9 官网版](https://seekon20715.github.io/seekone-website/promo/seekone-brand-1080p.mp4) · [竖屏版 9:16](https://seekon20715.github.io/seekone-website/promo/seekone-demo.mp4) · [Windows v2.6.2](https://aka.doubaocdn.com/s/tggChpgtCU) · [在线网页版](https://ocnmrqaz6ch5.doubao.link/app/app_17mbzxt1xmr)
+[**官网下载**](https://seekon20715.github.io/seekone-website/) · [安卓 APK v8.8.0](https://aka.doubaocdn.com/s/oxwsUpFfsJ) · [GitHub Release](https://github.com/seekon20715/seekone-website/releases/tag/v8.8.0) · [品牌片 16:9 官网版](https://seekon20715.github.io/seekone-website/promo/seekone-brand-1080p.mp4) · [竖屏版 9:16](https://seekon20715.github.io/seekone-website/promo/seekone-demo.mp4) · [Windows v2.6.2](https://aka.doubaocdn.com/s/tggChpgtCU) · [在线网页版](https://ocnmrqaz6ch5.doubao.link/app/app_17mbzxt1xmr)
 
 </div>
 
@@ -24,7 +24,7 @@ SeekOne 把「听懂需求」到「把事做完」塞进同一个界面：自己
 | **手机操控（Android）** | 无障碍读屏、点击、滑动、输入、跨 App 执行；关键步骤真实截图校验，做没做成不靠猜 |
 | **电脑接管（Windows）** | 可见光标、批量动作；跑命令、改配置、排故障，按「诊断 → 修复 → 验证」闭环 |
 | **深度研究** | 多轮检索、交叉核对，先给结论再给依据，引用来源标清楚 |
-| **全双工实时语音** | 边听边说、随时打断，切到别的 App 也能继续通话 |
+| **按住说话 · 连续语音** | 按住说话松手即发；实时语音自动断句、连续对话、边生成边朗读，回答时点光球可打断 |
 | **图片理解与生成** | 一次最多理解 4 张图片；支持生成与编辑图片 |
 | **本地优先 + 云同步** | 聊天记录、记忆与设置默认只存本机；登录云账号后可选同步，注销即永久删除云端数据 |
 
@@ -40,14 +40,14 @@ SeekOne 把「听懂需求」到「把事做完」塞进同一个界面：自己
 
 | 平台 | 版本 | 说明 |
 |---|---|---|
-| **Android** | v8.7.0（versionCode 78） | 已签名 APK，Android 8.0+，约 29 MB：[下载](https://aka.doubaocdn.com/s/5NMSmnnbDf) |
+| **Android** | v8.8.0（versionCode 88） | 已签名 APK，Android 8.0+，约 29 MB：[下载](https://aka.doubaocdn.com/s/oxwsUpFfsJ) |
 | **Windows** | v2.6.2（versionCode 262） | Windows 10 / 11 x64，在线更新版：[下载](https://aka.doubaocdn.com/s/tggChpgtCU) |
 | **网页版** | 在线最新 | 免安装，浏览器直达：[打开](https://ocnmrqaz6ch5.doubao.link/app/app_17mbzxt1xmr) |
 | **iPhone / iPad** | 网页版 | 暂未上架 App Store；Safari 打开网页版后「分享 → 添加到主屏幕」即可获得全屏 App 体验 |
 
 校验值（SHA-256）：
 
-- 安卓 APK：`37a8552c747a29afe987ee8328e2cc3977b9f40546afac7664299fa3495dbc92`
+- 安卓 APK：`30b0173dbd32065178c171d3391768cf8df2ccbaf5988394cc8aed7c2bec4f69`
 - Windows：`26ff11a4faf0033458ad4580c3d5f558b744fe4385acfdd176aca863616b7d93`
 
 ## 为什么是 SeekOne
