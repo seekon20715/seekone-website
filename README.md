@@ -8,7 +8,7 @@
 
 安卓 / Windows / 网页版 · 三端同源 · 免费下载使用
 
-[**官网下载**](https://seekon20715.github.io/seekone-website/) · [安卓 APK v8.6.0](https://aka.doubaocdn.com/s/05QVSOn0yy) · [GitHub Release](https://github.com/seekon20715/seekone-website/releases/tag/v8.6.0) · [品牌片 16:9 官网版](https://seekon20715.github.io/seekone-website/promo/seekone-brand-1080p.mp4) · [竖屏版 9:16](https://seekon20715.github.io/seekone-website/promo/seekone-demo.mp4) · [Windows v2.6.2](https://aka.doubaocdn.com/s/tggChpgtCU) · [在线网页版](https://ocnmrqaz6ch5.doubao.link/app/app_17mbzxt1xmr)
+[**官网下载**](https://seekon20715.github.io/seekone-website/) · [安卓 APK v8.7.0](https://aka.doubaocdn.com/s/Wmv7n96viJ) · [GitHub Release](https://github.com/seekon20715/seekone-website/releases/tag/v8.7.0) · [品牌片 16:9 官网版](https://seekon20715.github.io/seekone-website/promo/seekone-brand-1080p.mp4) · [竖屏版 9:16](https://seekon20715.github.io/seekone-website/promo/seekone-demo.mp4) · [Windows v2.6.2](https://aka.doubaocdn.com/s/tggChpgtCU) · [在线网页版](https://ocnmrqaz6ch5.doubao.link/app/app_17mbzxt1xmr)
 
 </div>
 
@@ -40,7 +40,7 @@ SeekOne 把「听懂需求」到「把事做完」塞进同一个界面：自己
 
 | 平台 | 版本 | 说明 |
 |---|---|---|
-| **Android** | v8.6.0（versionCode 77） | 已签名 APK，Android 8.0+，约 26 MB：[下载](https://aka.doubaocdn.com/s/05QVSOn0yy) |
+| **Android** | v8.7.0（versionCode 78） | 已签名 APK，Android 8.0+，约 29 MB：[下载](https://aka.doubaocdn.com/s/Wmv7n96viJ) |
 | **Windows** | v2.6.2（versionCode 262） | Windows 10 / 11 x64，在线更新版：[下载](https://aka.doubaocdn.com/s/tggChpgtCU) |
 | **网页版** | 在线最新 | 免安装，浏览器直达：[打开](https://ocnmrqaz6ch5.doubao.link/app/app_17mbzxt1xmr) |
 | **iPhone / iPad** | 网页版 | 暂未上架 App Store；Safari 打开网页版后「分享 → 添加到主屏幕」即可获得全屏 App 体验 |
@@ -53,7 +53,7 @@ SeekOne 把「听懂需求」到「把事做完」塞进同一个界面：自己
 ## 为什么是 SeekOne
 
 - **不是只给建议**：能交付文件、能操控设备、能自己校验结果。
-- **不用配 API Key**：v8.6.0 起模型请求统一走服务端安全网关，密钥只留服务端。
+- **不用配 API Key**：v8.6.0 起模型请求统一走服务端安全网关，密钥只留服务端；v8.7.0 新增手机号 + 密码账号与一机一号设备绑定（需在登录页配置已部署的网关地址）。
 - **本地优先**：记录默认只存你的设备；云同步由你主动开启。
 - **三端同源**：安卓、Windows、网页版能力一致，数据可迁移。
 - **免费使用**：免费下载，网关有每日基础额度，登录云账号后额度更多；上游忙时失败不扣额度。
