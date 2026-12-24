@@ -1,11 +1,11 @@
 {
   "android": {
-    "version": "9.0.0",
-    "versionCode": 90,
-    "url": "https://aka.doubaocdn.com/s/d8CoGCh7WE",
-    "sha256": "0bfea8840fa105d26cb505bcafbecb10b11cc300cd29dfc6f25e5389ade36156",
-    "size": 26574900,
-    "notes": "v9.0.0（版本代码 90）全能 AI 工作台版：① 新增 SeekOne AI Core，回答按任务类型与难度自动调整深度，模糊需求先确认关键问题，补充后自动续接执行；② 深度研究新增来源可信度评分、多来源共同表述与冲突识别；③ 编程工作区支持多文件读取/修改/保存、Python 与 JS 语法检查、失败自动修复；④ 新增独立「SeekOne 工作台」（对话 / 研究 / 图片 / 文件 / 代码 / 3D / 任务与记忆）；⑤ 长期记忆支持概念召回；⑥ 清理全部内置密钥，统一走 SeekOne 网关，包体更精简。"
+    "version": "9.1.0",
+    "versionCode": 91,
+    "url": "https://aka.doubaocdn.com/s/nsup6y9gyu",
+    "sha256": "8e1c8b3ca117921fd5470bf77584626299b12130cd2e50812bf5e0e4f11126b3",
+    "size": 26601186,
+    "notes": "v9.1.0（版本代码 91）Ultra 双端智能体版：① 「我的」新增 Ultra 双端智能体入口，手机与 Windows 电脑局域网配对后，一句话让 AI 真实操作电脑浏览器、截图、文件与安卓应用；② 手机端实时查看步骤、真实截图，审批覆盖文件/支付/Root 等危险操作，支持暂停/恢复/取消/一键停止；③ Windows 一体包内置本地协同中枢、Agent 与 AI 核心，仅复用现有智谱 API，数据本地运行；④ 修复智能体核心只空谈不动手的问题，加强执行提示、纠正重试与确定性兜底。"
   },
   "desktop": {
     "version": "2.6.2",
@@ -14,5 +14,12 @@
     "portableUrl": "https://aka.doubaocdn.com/s/tggChpgtCU",
     "sha256": "26ff11a4faf0033458ad4580c3d5f558b744fe4385acfdd176aca863616b7d93",
     "notes": "v2.6.2 在线更新版：新增 Windows 内置检查、下载、校验与安装流程；GitHub 暂停期间自动切换到可用官网源。便携包解压后运行 SeekOne.exe，安装版将在 Windows 本机重新打包后补充。"
+  },
+  "ultraWindows": {
+    "version": "9.1.0",
+    "url": "https://aka.doubaocdn.com/s/U3tBrbRY2S",
+    "sha256": "30a9f4b2423e01020cfe05e7b2b382b55805beffe8b87b383f30800212571c44",
+    "size": 211355492,
+    "notes": "Ultra 双端智能体 Windows 一体包 v9.1.0：便携 Python（Sync Hub + Agent Core）+ 自包含 Windows Agent（UI Automation + GDI + Playwright/本机 Edge），解压后双击「启动 SeekOne Ultra.bat」即可；首次填现有智谱 API Key，自动配对电脑并显示手机配对地址与 6 位配对码。"
   }
 }

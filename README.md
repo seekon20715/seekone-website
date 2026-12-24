@@ -8,7 +8,7 @@
 
 安卓 / Windows / 网页版 · 三端同源 · 免费下载使用
 
-[**官网下载**](https://seekon20715.github.io/seekone-website/) · [安卓 APK v9.0.0](https://aka.doubaocdn.com/s/d8CoGCh7WE) · [GitHub Release](https://github.com/seekon20715/seekone-website/releases/tag/v9.0.0) · [品牌片 16:9 官网版](https://seekon20715.github.io/seekone-website/promo/seekone-brand-1080p.mp4) · [竖屏版 9:16](https://seekon20715.github.io/seekone-website/promo/seekone-demo.mp4) · [Windows v2.6.2](https://aka.doubaocdn.com/s/tggChpgtCU) · [在线网页版](https://ocnmrqaz6ch5.doubao.link/app/app_17mbzxt1xmr)
+[**官网下载**](https://seekon20715.github.io/seekone-website/) · [安卓 APK v9.1.0](https://aka.doubaocdn.com/s/nsup6y9gyu) · [GitHub Release](https://github.com/seekon20715/seekone-website/releases/tag/v9.1.0) · [品牌片 16:9 官网版](https://seekon20715.github.io/seekone-website/promo/seekone-brand-1080p.mp4) · [竖屏版 9:16](https://seekon20715.github.io/seekone-website/promo/seekone-demo.mp4) · [Windows v2.6.2](https://aka.doubaocdn.com/s/tggChpgtCU) · [在线网页版](https://ocnmrqaz6ch5.doubao.link/app/app_17mbzxt1xmr)
 
 </div>
 
@@ -20,7 +20,7 @@ SeekOne 把「听懂需求」到「把事做完」塞进同一个界面：自己
 
 | 能力 | 说明 |
 |---|---|
-| **AI Core 与全能工作台（v9.0.0）** | 回答按任务类型与难度自动调整深度，模糊需求先确认关键问题、补充后自动续接；独立工作台覆盖对话 / 研究 / 图片 / 文件 / 代码 / 3D / 任务与记忆 |
+| **AI Core 与全能工作台（v9.1.0）** | 回答按任务类型与难度自动调整深度，模糊需求先确认关键问题、补充后自动续接；独立工作台覆盖对话 / 研究 / 图片 / 文件 / 代码 / 3D / 任务与记忆 |
 | **深度研究** | 多轮检索、来源可信度评分、多来源共同表述与冲突识别，先给结论再给依据 |
 | **Work 工作模式** | 一句话说清目标，自动判断任务难度、拆解步骤、边规划边执行，交付 Word / Excel / PPT / 可预览网页，交付前自检返工 |
 | **手机操控（Android）** | 无障碍读屏、点击、滑动、输入、跨 App 执行；关键步骤真实截图校验，做没做成不靠猜 |
@@ -41,7 +41,7 @@ SeekOne 把「听懂需求」到「把事做完」塞进同一个界面：自己
 
 | 平台 | 版本 | 说明 |
 |---|---|---|
-| **Android** | v9.0.0（versionCode 90） | 已签名 APK，Android 8.0+，约 25 MB：[下载](https://aka.doubaocdn.com/s/d8CoGCh7WE) |
+| **Android** | v9.1.0（versionCode 90） | 已签名 APK，Android 8.0+，约 25 MB：[下载](https://aka.doubaocdn.com/s/nsup6y9gyu) |
 | **Windows** | v2.6.2（versionCode 262） | Windows 10 / 11 x64，在线更新版：[下载](https://aka.doubaocdn.com/s/tggChpgtCU) |
 | **网页版** | 在线最新 | 免安装，浏览器直达：[打开](https://ocnmrqaz6ch5.doubao.link/app/app_17mbzxt1xmr) |
 | **iPhone / iPad** | 网页版 | 暂未上架 App Store；Safari 打开网页版后「分享 → 添加到主屏幕」即可获得全屏 App 体验 |
