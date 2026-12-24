@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>SeekOne — 能替你干活的 AI 工作台｜官网</title>
+<style id="seekone-pure-host">#ccm-html-header-ssr,#ccm-html-header-ssr-bootstrap,#miaoda-html-comment,#__miaoda_comment_text_highlight{display:none!important;visibility:hidden!important;pointer-events:none!important;opacity:0!important}</style>
 <script>
 /* SeekOne 品牌纯净层：隐藏宿主平台注入的页面工具栏、评论区与水印，并固定自己的页面标题（不改动页面内容） */
 (function(){
@@ -1015,6 +1016,7 @@ footer{padding:64px 0 28px;border-top:1px solid var(--line-2);margin-top:48px}
   /* ===== 官网检查更新 ===== */
   var SITE_VERSION = (document.querySelector('meta[name="seekone-app-version"]') || {}).content || '8.8.0';
   var SITE_CODE = parseInt((document.querySelector('meta[name="seekone-app-version-code"]') || {}).content || '0', 10) || 0;
+  var SITE_NOTES = (document.querySelector('meta[name="seekone-app-notes"]') || {}).content || '';
   var updateModal = $('#updateModal'), updateBody = $('#updateBody'), updateTitle = $('#updateTitle');
   var stripTitle = $('#updateStripTitle'), stripSub = $('#updateStripSub');
   var updateSeq = 0;
@@ -1097,11 +1099,12 @@ footer{padding:64px 0 28px;border-top:1px solid var(--line-2);margin-top:48px}
       if (a.notes) html += '<div class="upd-notes">' + esc(a.notes) + '</div>';
       html += '<div class="upd-actions"><a class="btn btn-accent" href="' + esc(a.url) + '" target="_blank" rel="noopener" download="SeekOne-' + esc(a.version) + '-android.apk">立即下载新版</a><button class="btn btn-ghost" type="button" data-update-close>稍后再说</button></div>';
     } else {
+      var latestUrl = (a.url && normalizeCode(a.versionCode) >= SITE_CODE) ? a.url : '';
       html += '<div class="upd-hero ok"><span class="upd-badge">✓</span><div><h4>当前已是最新版本</h4><p>' + esc(cur) + ' 已是最新。后续有新版本会在这里提示，也可直接下载安装。</p></div></div>';
-      html += '<div class="upd-row"><span>安卓最新版本</span><b>v' + esc(a.version || SITE_VERSION) + (a.versionCode ? '（versionCode ' + esc(a.versionCode) + '）' : '') + '</b></div>';
+      html += '<div class="upd-row"><span>安卓最新版本</span><b>v' + esc(SITE_VERSION) + (SITE_CODE ? '（versionCode ' + SITE_CODE + '）' : '') + '</b></div>';
       if (d.version) html += '<div class="upd-row"><span>Windows 最新版本</span><b>v' + esc(d.version) + '</b></div>';
-      if (a.notes) html += '<div class="upd-notes">' + esc(a.notes) + '</div>';
-      html += '<div class="upd-actions"><button class="btn btn-dark" type="button" id="updRetry">再次检查</button><a class="btn btn-ghost" href="' + esc(a.url || '#download') + '" target="_blank" rel="noopener">下载最新安装包</a></div>';
+      if (SITE_NOTES) html += '<div class="upd-notes">' + esc(SITE_NOTES) + '</div>';
+      html += '<div class="upd-actions"><button class="btn btn-dark" type="button" id="updRetry">再次检查</button><a class="btn btn-ghost" href="' + esc(latestUrl || '#download') + '" target="_blank" rel="noopener">下载最新安装包</a></div>';
     }
     updateBody.innerHTML = html;
     wireRetry();
