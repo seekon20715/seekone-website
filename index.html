@@ -1056,8 +1056,22 @@ footer{padding:64px 0 28px;border-top:1px solid var(--line-2);margin-top:48px}
       } catch(e){ finish(null); }
     });
   }
+  /* 内置当前版本清单：网络受限或各更新源缓存未刷新时，检查更新仍能正常返回当前版本与安装包 */
+  var INLINE_MANIFEST = {
+    android: {
+      version: SITE_VERSION,
+      versionCode: SITE_CODE,
+      url: (document.querySelector('meta[name="seekone-app-apk"]') || {}).content || '',
+      sha256: (document.querySelector('meta[name="seekone-app-sha256"]') || {}).content || '',
+      notes: (document.querySelector('meta[name="seekone-app-notes"]') || {}).content || ''
+    },
+    desktop: {
+      version: (document.querySelector('meta[name="seekone-desktop-version"]') || {}).content || '',
+      versionCode: 262
+    }
+  };
   function loadManifest(){
-    var best = null, bestCode = -1, i = 0;
+    var best = INLINE_MANIFEST, bestCode = normalizeCode(INLINE_MANIFEST.android.versionCode), i = 0;
     function next(){
       if (i >= UPDATE_URLS.length) return Promise.resolve(best);
       var base = UPDATE_URLS[i++];
@@ -1065,7 +1079,7 @@ footer{padding:64px 0 28px;border-top:1px solid var(--line-2);margin-top:48px}
       return fetchJson(url).then(function(j){
         if (j) {
           var a = j.android || {}, code = normalizeCode(a.versionCode);
-          var better = best === null || code > bestCode || (code === bestCode && compareVersion(a.version, best.android.version) > 0);
+          var better = code > bestCode || (code === bestCode && compareVersion(a.version, best.android.version) > 0);
           if (better) { best = j; bestCode = code; }
           if (code > SITE_CODE) return best;
         }
