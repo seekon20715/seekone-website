@@ -1,0 +1,18 @@
+{
+  "android": {
+    "version": "8.6.0",
+    "versionCode": 77,
+    "url": "https://aka.doubaocdn.com/s/05QVSOn0yy",
+    "sha256": "37a8552c747a29afe987ee8328e2cc3977b9f40546afac7664299fa3495dbc92",
+    "size": 27101287,
+    "notes": "v8.6.0（版本代码 77）上线门槛版：① 新增服务端安全网关，模型密钥只留服务端，匿名设备令牌 + 每日额度防刷，高峰期不扣用户额度；② 内容安全审核，违规表述直接拦截；③ 云账号注册/登录与多端云同步，登录自动恢复备份，支持注销账号并删除云端数据；④ 匿名崩溃与稳定性上报，问题可追踪修复；⑤ 首次启动隐私同意，隐私政策与用户协议全面更新；⑥ 新增反馈举报入口与清晰额度提示，保留 8.5.0 免费强引擎、8.4.0 真本机账号等能力。"
+  },
+  "desktop": {
+    "version": "2.6.2",
+    "versionCode": 262,
+    "url": "https://aka.doubaocdn.com/s/tggChpgtCU",
+    "portableUrl": "https://aka.doubaocdn.com/s/tggChpgtCU",
+    "sha256": "26ff11a4faf0033458ad4580c3d5f558b744fe4385acfdd176aca863616b7d93",
+    "notes": "v2.6.2 在线更新版：新增 Windows 内置检查、下载、校验与安装流程；GitHub 暂停期间自动切换到可用官网源。便携包解压后运行 SeekOne.exe，安装版将在 Windows 本机重新打包后补充。"
+  }
+}
