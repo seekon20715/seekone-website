@@ -1,33 +1,91 @@
-# SeekOne 官网（v8.6.0）
+<div align="center">
 
-SeekOne 个人 AI 工作台官方网站静态页，已通过 GitHub Pages 独立托管。
+<img src="promo/banner.png" alt="SeekOne — 能替你干活的 AI 工作台" width="100%">
 
-- 官网地址：https://seekon20715.github.io/seekone-website/
-- 安卓 APK v8.6.0（versionCode 77，已签名）：https://aka.doubaocdn.com/s/05QVSOn0yy
-- 网页版（免安装）：https://ocnmrqaz6ch5.doubao.link/app/app_17mbzxt1mxr
-- 产品源码仓库（私有）：https://github.com/seekon20715/seekone
-- Windows 桌面端 v2.6.2：https://aka.doubaocdn.com/s/tggChpgtCU
-- 说明：产品源码仓库为私有仓库，官网不提供其 Release 链接，所有公开下载统一走官网下载区与 CDN。
+# SeekOne
 
-## 本仓库内容
+### 不只是聊天，是能替你干活的 AI 工作台
 
-- `index.html`：品牌官网单页（自包含、零外链图片；sticky 导航、Hero 产品演示、Bento 能力网格、四步工作流、深色安全合规区、下载区、FAQ、隐私政策/用户协议弹窗）
-- `update.json`：安卓端检查更新元信息（v8.6.0 / versionCode 77）
+安卓 / Windows / 网页版 · 三端同源 · 免费下载使用
+
+[**官网下载**](https://seekon20715.github.io/seekone-website/) · [安卓 APK v8.6.0](https://aka.doubaocdn.com/s/05QVSOn0yy) · [Windows v2.6.2](https://aka.doubaocdn.com/s/tggChpgtCU) · [在线网页版](https://ocnmrqaz6ch5.doubao.link/app/app_17mbzxt1xmr)
+
+</div>
+
+---
+
+## 它能做什么
+
+SeekOne 把「听懂需求」到「把事做完」塞进同一个界面：自己拆步骤、自己执行、交付前自检，最后把结果交到你手上。
+
+| 能力 | 说明 |
+|---|---|
+| **Work 工作模式** | 一句话说清目标，自动判断任务难度、拆解步骤、边规划边执行，交付 Word / Excel / PPT / 可预览网页，交付前自检返工 |
+| **手机操控（Android）** | 无障碍读屏、点击、滑动、输入、跨 App 执行；关键步骤真实截图校验，做没做成不靠猜 |
+| **电脑接管（Windows）** | 可见光标、批量动作；跑命令、改配置、排故障，按「诊断 → 修复 → 验证」闭环 |
+| **深度研究** | 多轮检索、交叉核对，先给结论再给依据，引用来源标清楚 |
+| **全双工实时语音** | 边听边说、随时打断，切到别的 App 也能继续通话 |
+| **图片理解与生成** | 一次最多理解 4 张图片；支持生成与编辑图片 |
+| **本地优先 + 云同步** | 聊天记录、记忆与设置默认只存本机；登录云账号后可选同步，注销即永久删除云端数据 |
+
+<div align="center">
+
+<img src="promo/poster-features.png" alt="SeekOne 功能清单" width="46%">
+&nbsp;
+<img src="promo/poster-android.png" alt="SeekOne 安卓 AI 工作台" width="46%">
+
+</div>
+
+## 下载
+
+| 平台 | 版本 | 说明 |
+|---|---|---|
+| **Android** | v8.6.0（versionCode 77） | 已签名 APK，Android 8.0+，约 26 MB：[下载](https://aka.doubaocdn.com/s/05QVSOn0yy) |
+| **Windows** | v2.6.2（versionCode 262） | Windows 10 / 11 x64，在线更新版：[下载](https://aka.doubaocdn.com/s/tggChpgtCU) |
+| **网页版** | 在线最新 | 免安装，浏览器直达：[打开](https://ocnmrqaz6ch5.doubao.link/app/app_17mbzxt1xmr) |
+| **iPhone / iPad** | 网页版 | 暂未上架 App Store；Safari 打开网页版后「分享 → 添加到主屏幕」即可获得全屏 App 体验 |
+
+校验值（SHA-256）：
+
+- 安卓 APK：`37a8552c747a29afe987ee8328e2cc3977b9f40546afac7664299fa3495dbc92`
+- Windows：`26ff11a4faf0033458ad4580c3d5f558b744fe4385acfdd176aca863616b7d93`
+
+## 为什么是 SeekOne
+
+- **不是只给建议**：能交付文件、能操控设备、能自己校验结果。
+- **不用配 API Key**：v8.6.0 起模型请求统一走服务端安全网关，密钥只留服务端。
+- **本地优先**：记录默认只存你的设备；云同步由你主动开启。
+- **三端同源**：安卓、Windows、网页版能力一致，数据可迁移。
+- **免费使用**：免费下载，网关有每日基础额度，登录云账号后额度更多；上游忙时失败不扣额度。
+
+## 隐私与边界
+
+- 首次启动先征得隐私同意；提供反馈举报入口；匿名崩溃摘要可在设置中关闭。
+- 手机操控需要手动授权无障碍服务，可随时关闭；验证码、支付等敏感页面需本人操作。
+- 电脑接管只能用于你本人设备上的合法用途。
+- AI 生成内容可能不准确，涉及医疗、法律、金融等专业问题请咨询有资质的专业人士。
+- iPhone / iPad 目前仅支持网页版添加到主屏幕，没有原生 App Store 版本。
+
+完整条款见官网「隐私政策」「用户协议」。
+
+<div align="center">
+<img src="promo/poster-qr.png" alt="扫码打开 SeekOne 官网" width="38%">
+</div>
+
+## 站点与仓库说明
+
+- `index.html`：SeekOne 品牌官网（单文件自包含、响应式、零外链图片；Bento 能力区、下载区、FAQ、隐私政策 / 用户协议弹窗）
+- `promo/`：宣传海报、主页背景与头像素材
+- `update.json`：客户端检查更新元信息
 - `SeekOne-iOS.mobileconfig`：iPhone / iPad 主屏幕 WebClip 配置
-- `robots.txt`、`sitemap.xml`、`CNAME`、`.nojekyll`
+- `robots.txt` / `sitemap.xml` / `.nojekyll`：SEO 与 GitHub Pages 配置
 
-## v8.6.0 主要更新
+官网地址：<https://seekon20715.github.io/seekone-website/>
 
-1. 服务端安全网关：模型密钥只留服务端，匿名设备令牌 + 每日额度防刷，上游忙时不扣额度
-2. 内容安全审核：违规表述拦截并返回友好提示
-3. 云账号注册 / 登录与多端云同步，支持注销账号并删除云端数据
-4. 匿名崩溃与稳定性上报
-5. 首次启动隐私同意，隐私政策与用户协议更新，新增举报反馈入口
+## 反馈
 
-## 自定义域名
+用着哪里难用、装不上、希望增加什么能力，欢迎在 [Issues](https://github.com/seekon20715/seekone-website/issues) 里直接说。真实反馈比夸奖更有用。
 
-`seekone.duckdns.org` 已在 DNS 解析到 GitHub Pages，但该域名目前被旧 GitHub 账号（3142395，已暂停）在 GitHub Pages 中占用。需在 DuckDNS 添加 GitHub 验证 TXT 记录并在新账号验证域名所有权（或旧账号删除自定义域名）后，才能绑定到本仓库。
+## License
 
-## 发布
-
-推送 `main` 分支后 GitHub Pages 自动构建，通常 1 分钟内生效。
+代码与页面仅用于 SeekOne 官网展示，版权归 SeekOne 所有；未经许可请勿将 SeekOne 名称、图标与页面冒充为其他产品。
