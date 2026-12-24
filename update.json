@@ -25,15 +25,15 @@
   "mac": {
     "version": "2.7.0",
     "versionCode": 270,
-    "url": "https://aka.doubaocdn.com/s/UaPlMWqldt",
-    "arm64Url": "https://aka.doubaocdn.com/s/UaPlMWqldt",
-    "x64Url": "https://aka.doubaocdn.com/s/OdjwWpbu0a",
-    "size": 122659935,
-    "arm64Size": 122659935,
-    "x64Size": 128744874,
-    "sha256": "cc2e3a9a9ebd295fba123a24045f86cf7edd60b3a226dc2623d581322aa2c8e6",
-    "arm64Sha256": "cc2e3a9a9ebd295fba123a24045f86cf7edd60b3a226dc2623d581322aa2c8e6",
-    "x64Sha256": "75f77df18914e5630ee917d869e70574117db858f5909c8de7d65b43c70f9bc6",
+    "url": "https://aka.doubaocdn.com/s/fWTU2nJkkQ",
+    "arm64Url": "https://aka.doubaocdn.com/s/fWTU2nJkkQ",
+    "x64Url": "https://aka.doubaocdn.com/s/qEPVi8hlgs",
+    "size": 122660317,
+    "arm64Size": 122660317,
+    "x64Size": 128745243,
+    "sha256": "c8871b0cc88c4c5e9ffe167fe31328273e71f8cfbfa7cc0b8fb64e6adc17d4e7",
+    "arm64Sha256": "c8871b0cc88c4c5e9ffe167fe31328273e71f8cfbfa7cc0b8fb64e6adc17d4e7",
+    "x64Sha256": "6505d7204d231481306c72a84a20c6725d0602f59b728cbb6ce5093f5f216502",
     "notes": "v2.7.0 macOS 原生桌面第三方应用：Apple 芯片（arm64）与 Intel（x64）双版本，独立 .app 应用窗口与 Dock 图标；新增 macOS 原生电脑操控（截图、点击、输入、滚动、打开应用、多步批处理、窗口列表）、zsh 命令执行与危险命令拦截；适配 macOS 菜单栏、辅助功能与屏幕录制权限引导。未做 Apple 公证，首次打开请右键「打开」，或在终端执行 xattr -dr com.apple.quarantine /Applications/SeekOne.app。"
   }
 }
