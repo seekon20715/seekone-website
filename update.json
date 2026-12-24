@@ -1,11 +1,11 @@
 {
   "android": {
-    "version": "8.7.6",
-    "versionCode": 84,
-    "url": "https://aka.doubaocdn.com/s/2ccD3aIxyh",
-    "sha256": "19cff0d325f6472e3a00b7b1bad3fd580024464bd8793757b08be3f9d5a79cb4",
-    "size": 29525912,
-    "notes": "v8.7.6（版本代码 84）更新地址修复版：① 安卓原生检查更新地址改用新官网 https://seekon20715.github.io/seekone-website/ ；② 修复官网版本代码元信息长期停留在 77 导致 App 永远判定“已是最新”的问题，现同步为 84；③ 客户端设置、关于页与内置提示中的旧官网地址全部替换为新官网，App 内检查更新可正常检出并下载新版。"
+    "version": "8.7.7",
+    "versionCode": 85,
+    "url": "https://aka.doubaocdn.com/s/g9sklSioiV",
+    "sha256": "3408b52188e576ad0c488a39c50bc6d914f2a0b5ec11e8c9e33985ae26ded4f1",
+    "size": 29525956,
+    "notes": "v8.7.7（版本代码 85）国内官网入口版：① 官网按钮与设置/关于/内置提示改为国内可直接访问的 SeekOne 官方站点，不再依赖 github.io；② 检查更新新增 jsDelivr CDN 源，并保留 GitHub Pages / raw 回退，手机网络打不开 GitHub Pages 时仍能检测新版；③ 同步 v8.7.7 安装包。"
   },
   "desktop": {
     "version": "2.6.2",
