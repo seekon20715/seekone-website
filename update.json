@@ -21,5 +21,19 @@
     "sha256": "5405f447b6bf968ff607d5b6faec7dd826960c9d4eec593e739f7f4663061001",
     "size": 211698462,
     "notes": "Ultra 双端智能体 + AI 能力网关 Windows 一体包 v9.1.1：便携 Python（Sync Hub + Agent Core + AI 能力网关）+ 自包含 Windows Agent。解压后双击「启动 SeekOne Ultra.bat」，首次填现有智谱 API Key，自动启动 8787 协同中枢与 8788 能力网关，并显示手机配对地址与 6 位配对码；手机配对后点「打开能力工作台」即可使用研究/编程/文件/图片/3D/长期记忆。"
+  },
+  "mac": {
+    "version": "2.7.0",
+    "versionCode": 270,
+    "url": "https://aka.doubaocdn.com/s/UaPlMWqldt",
+    "arm64Url": "https://aka.doubaocdn.com/s/UaPlMWqldt",
+    "x64Url": "https://aka.doubaocdn.com/s/OdjwWpbu0a",
+    "size": 122659935,
+    "arm64Size": 122659935,
+    "x64Size": 128744874,
+    "sha256": "cc2e3a9a9ebd295fba123a24045f86cf7edd60b3a226dc2623d581322aa2c8e6",
+    "arm64Sha256": "cc2e3a9a9ebd295fba123a24045f86cf7edd60b3a226dc2623d581322aa2c8e6",
+    "x64Sha256": "75f77df18914e5630ee917d869e70574117db858f5909c8de7d65b43c70f9bc6",
+    "notes": "v2.7.0 macOS 原生桌面第三方应用：Apple 芯片（arm64）与 Intel（x64）双版本，独立 .app 应用窗口与 Dock 图标；新增 macOS 原生电脑操控（截图、点击、输入、滚动、打开应用、多步批处理、窗口列表）、zsh 命令执行与危险命令拦截；适配 macOS 菜单栏、辅助功能与屏幕录制权限引导。未做 Apple 公证，首次打开请右键「打开」，或在终端执行 xattr -dr com.apple.quarantine /Applications/SeekOne.app。"
   }
 }
