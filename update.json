@@ -2,9 +2,9 @@
   "android": {
     "version": "8.9.0",
     "versionCode": 89,
-    "url": "https://aka.doubaocdn.com/s/ZKiUNCGndX",
-    "sha256": "902a96b0b5d0ebdbdc04a16bacab9242fe18deeeb94456474b662be6547ab2be",
-    "size": 29077046,
+    "url": "https://aka.doubaocdn.com/s/0OUSyvUbnB",
+    "sha256": "072d4a751bbe75421c03c2e90de358b04d24d1607605f665d0b847a7171ffcfc",
+    "size": 28968638,
     "notes": "v8.9.0（版本代码 89）语音与体验升级：① 按住说话新增蓝色动态录音条，边说边实时转写上屏，松手发送、上滑取消；② 语音播报更清晰、响应更快；③ 修复口语化与县城天气查询，日常闲聊回复更自然；④ 全新品牌图标，对话页标题、头像与追问标签更干净。"
   },
   "desktop": {
