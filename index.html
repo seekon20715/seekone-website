@@ -522,8 +522,9 @@ h1 .grad{background:linear-gradient(100deg,#2F9E63 0%,#58B76A 42%,#3D8BDA 78%,#5
 .hero-update svg{color:#2F9E63}
 /* collab badge */
 .qq-collab-badge{display:flex;width:fit-content;align-items:center;gap:12px;margin:0 auto 16px;padding:8px 10px 8px 10px;border-radius:999px;background:linear-gradient(100deg,rgba(255,255,255,.96),rgba(234,247,226,.96));border:2px solid rgba(63,158,88,.38);box-shadow:0 18px 42px -22px rgba(20,38,79,.55),0 2px 0 #fff inset;text-align:left;backdrop-filter:blur(10px)}
-.qq-collab-ico{width:42px;height:42px;border-radius:50%;background:linear-gradient(145deg,#DFF4FF,#EAF8DD);display:grid;place-items:center;flex:0 0 auto;box-shadow:0 4px 12px -6px rgba(20,38,79,.4);animation:qqbob 3.4s ease-in-out infinite}
-.qq-collab-ico svg{width:34px;height:34px}
+.qq-collab-ico{width:64px;height:38px;border-radius:0;background:none;display:flex;align-items:center;flex:0 0 auto;animation:qqbob 3.4s ease-in-out infinite}
+.qq-collab-ico img{width:36px;height:36px;border-radius:50%;object-fit:cover;border:2px solid #fff;background:#EAF8DD;box-shadow:0 4px 12px -4px rgba(20,38,79,.45)}
+.qq-collab-ico img+img{margin-left:-12px}
 @keyframes qqbob{50%{transform:translateY(-3px) rotate(-4deg)}}
 .qq-collab-txt{display:flex;flex-direction:column;line-height:1.3}
 .qq-collab-txt b{font-size:14px;color:#14264F;letter-spacing:.01em}
@@ -631,17 +632,32 @@ footer{border-top-color:rgba(63,158,88,.18);background:rgba(255,255,255,.45)}
   .qq-meadow-copy p{font-size:11.5px}
 }
 @media (max-width:760px){
-  .hero{padding-top:112px}
-  .eyebrow{display:inline-block;max-width:100%;font-size:11px;line-height:1.65;padding:7px 13px;border-radius:18px;text-wrap:balance}
-  .eyebrow .dot{display:none}
-  .qq-collab-badge{width:100%;max-width:430px;border-radius:22px;padding:8px 10px;gap:9px}
-  .qq-collab-ico{width:36px;height:36px}.qq-collab-tag{display:none}
-  .qq-meadow{aspect-ratio:auto;display:flex;flex-direction:column;border-radius:24px}
+  .hero{padding-top:84px;padding-bottom:34px}
+  .hero .wrap{display:flex;flex-direction:column;align-items:center}
+  .hero-copy{display:contents}
+  .qq-collab-badge{order:1;width:100%;max-width:430px;border-radius:22px;padding:7px 10px;gap:9px;margin-bottom:12px}
+  .qq-collab-ico{width:54px;height:32px}
+  .qq-collab-ico img{width:30px;height:30px}
+  .qq-collab-ico img+img{margin-left:-10px}
+  .qq-collab-txt b{font-size:13px}
+  .qq-collab-txt span{font-size:10.5px}
+  .qq-collab-tag{display:none}
+  .qq-meadow{order:2;width:100%;aspect-ratio:auto;display:flex;flex-direction:column;border-radius:24px;margin:0 auto 16px;border-width:3px}
   .qq-meadow-img{position:relative;order:2;width:100%;height:auto;aspect-ratio:2321/1016;object-fit:cover}
-  .qq-meadow-copy{position:relative;order:1;left:auto;top:auto;transform:none;width:auto;background:#F7FBF2;border:0;box-shadow:none;border-radius:0;padding:16px 18px 12px}
-  .qq-meadow-copy p{margin-top:5px;font-size:11.5px}
-  .qq-meadow-tags{margin-top:8px}
-  .stage{margin-top:34px}
+  .qq-meadow-copy{position:relative;order:1;left:auto;top:auto;transform:none;width:auto;background:#F7FBF2;border:0;box-shadow:none;border-radius:0;padding:11px 16px 10px;display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left}
+  .qq-meadow-kicker{display:none}
+  .qq-meadow-copy h3{font-size:19px;margin:0;line-height:1.25;white-space:nowrap}
+  .qq-meadow-copy h3 br{display:none}
+  .qq-meadow-copy p,.qq-meadow-tags{display:none}
+  .eyebrow{order:3;display:inline-block;max-width:100%;font-size:11px;line-height:1.65;padding:7px 13px;border-radius:18px;text-wrap:balance;margin-top:0}
+  .eyebrow .dot{display:none}
+  h1{order:4;margin-top:12px}
+  .hero-sub{order:5;margin-top:16px}
+  .hero-cta{order:6;margin-top:22px}
+  .hero-meta{order:7;margin-top:16px}
+  .hero-update{order:8;margin-top:14px}
+  .stage{order:9;margin-top:30px;width:100%}
+  .trust{order:10;margin-top:28px}
   .float{transform:scale(.88)}.float-phone{right:-8px;top:58px}.float-voice{left:-8px;bottom:22px}
 }
 </style>
@@ -679,12 +695,10 @@ footer{border-top-color:rgba(63,158,88,.18);background:rgba(255,255,255,.45)}
   <div class="wrap">
     <div class="hero-copy">
       <div class="qq-collab-badge">
-        <span class="qq-collab-ico" aria-hidden="true">
-          <svg viewBox="0 0 64 64"><circle cx="32" cy="35" r="21" fill="#FFFDF5" stroke="#E4E0D2" stroke-width="3"/><circle cx="17" cy="27" r="10" fill="#FFFDF5" stroke="#E4E0D2" stroke-width="3"/><circle cx="47" cy="27" r="10" fill="#FFFDF5" stroke="#E4E0D2" stroke-width="3"/><circle cx="23" cy="43" r="11" fill="#FFFDF5" stroke="#E4E0D2" stroke-width="3"/><circle cx="41" cy="43" r="11" fill="#FFFDF5" stroke="#E4E0D2" stroke-width="3"/><ellipse cx="32" cy="27" rx="12" ry="13" fill="#F8E6C8" stroke="#D8C3A0" stroke-width="2.5"/><circle cx="27.5" cy="25" r="2" fill="#14264F"/><circle cx="36.5" cy="25" r="2" fill="#14264F"/><path d="M29 31c2 2 4 2 6 0" stroke="#B96A56" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M19 14c-3-5 4-8 6-3M45 14c3-5-4-8-6-3" stroke="#D8C3A0" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
-        </span>
+        <span class="qq-collab-ico" aria-hidden="true"><img src="https://aka.doubaocdn.com/s/DvZQX07unD" alt=""><img src="https://aka.doubaocdn.com/s/LMbAQBzrbT" alt=""></span>
         <div class="qq-collab-txt">
-          <b>青青草原 · 羊羊伙伴联动主题</b>
-          <span>云朵白 × 夜空蓝 × 草原绿 × 星轨紫蓝，全站上线</span>
+          <b>青青草原 · 喜羊羊 × 灰太狼联动主题</b>
+          <span>官网整站联动 · 云朵白 × 夜空蓝 × 草原绿 × 星轨紫蓝</span>
         </div>
         <span class="qq-collab-tag">联动中</span>
       </div>
