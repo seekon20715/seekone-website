@@ -1,26 +1,26 @@
 {
   "android": {
-    "version": "9.7.1",
-    "versionCode": 106,
-    "url": "https://aka.doubaocdn.com/s/Jib0V4e3Xu",
-    "sha256": "6fc0014857c2833a4b3c884e8a134f35c8d7b336b11e496be7dfaf7c3ead3e2c",
-    "size": 329659941,
-    "xiaomiUrl": "https://aka.doubaocdn.com/s/47Tg7rUotN",
-    "xiaomiSha256": "75904576c44ebfaff7bd1aa3b882550720c67965d817258599a1f5cdaeb56df4",
-    "xiaomiSize": 329659881,
-    "notes": "v9.7.1（版本代码 106）：重做“做网页”交付能力，新增花束/花店/花艺专属成品网页生成器——原创手绑花束主视觉、4 款花束商品、30 秒花束定制器（场合/色系/预算实时切换）、配送流程、花友评价与预约表单，桌面与手机端自适应，并可对话内继续改稿（如加常见问题）；保留内置 229MB 离线语音、青青草原等主题、AI 助手中心与三端软件内更新。"
+    "version": "9.7.2",
+    "versionCode": 107,
+    "url": "https://aka.doubaocdn.com/s/ZO1vgmmRk2",
+    "sha256": "1fa66b4d5fd38f0e57dcabf662c5eac63759da0c23358d420f300624c83c4753",
+    "size": 329661289,
+    "xiaomiUrl": "https://aka.doubaocdn.com/s/MaB791USCy",
+    "xiaomiSha256": "e8a8a49f80664cd8a2f3fae147d4e44dbf23a1fcb1f7d6f158c957e5235a6c82",
+    "xiaomiSize": 329661233,
+    "notes": "v9.7.2（版本代码 107）强模型兜底与语音打断版：① 强模型输出预算默认 16K、空正文重试升到 32K，reasoning_effort 首次 medium→重试 low→兜底关闭思考，连续只返回思考过程会自动降档重试并强制输出正文或调用交付工具；② 工具调用碎片按 index 聚合、异常参数自动修复重试；非预设网页主题改由强模型真实调用 create_webpage 生成，不再套通用企业模板；③ 语音新增 64ms 帧持续人声打断，附和短词不误打断；保留花束成品网页、229MB 离线语音、青青草原等主题。"
   },
   "desktop": {
-    "version": "3.1.1",
-    "versionCode": 311,
-    "url": "https://aka.doubaocdn.com/s/N76Q2yqsyU",
-    "setupUrl": "https://aka.doubaocdn.com/s/N76Q2yqsyU",
-    "portableUrl": "https://aka.doubaocdn.com/s/N76Q2yqsyU",
-    "sha256": "45704e8c61afc4a8fdc21571670a35e57ea612bc9c06d92ee2f2ee4f2d2f1551",
-    "exeSha256": "45704e8c61afc4a8fdc21571670a35e57ea612bc9c06d92ee2f2ee4f2d2f1551",
-    "sizeExe": 326076142,
-    "sizePortable": 326076142,
-    "notes": "v3.1.1：重做“做网页”交付能力，新增花束/花艺主题专属成品网页生成器（原创花束主视觉、商品、定制器、评价与预约表单，支持对话内改稿），Windows 与 macOS 同步；保留内置 229MB 离线语音、AI 助手中心、主题 2.0、网页真交付、电脑接管与软件内更新。"
+    "version": "3.1.2",
+    "versionCode": 312,
+    "url": "https://aka.doubaocdn.com/s/kAOZgsTocA",
+    "setupUrl": "https://aka.doubaocdn.com/s/kAOZgsTocA",
+    "portableUrl": "https://aka.doubaocdn.com/s/kAOZgsTocA",
+    "sha256": "41046a20f620340df56f98c92072c7ad3f321f1f8a95043e2d28abb4ddadb729",
+    "exeSha256": "41046a20f620340df56f98c92072c7ad3f321f1f8a95043e2d28abb4ddadb729",
+    "sizeExe": 326077660,
+    "sizePortable": 326077660,
+    "notes": "v3.1.2：强模型默认 16K 输出预算、空正文自动降档重试并强制输出/交付，新增 reasoning_effort 与 max_completion_tokens 兼容；非预设网页主题交给模型调用 create_webpage 真实生成；语音朗读支持 barge-in 打断；Windows 与 macOS 同步，保留 229MB 离线语音、AI 助手中心与软件内更新。"
   },
   "ultraWindows": {
     "version": "9.1.1",
@@ -30,17 +30,17 @@
     "notes": "Ultra 双端智能体 + AI 能力网关 Windows 一体包 v9.1.1：便携 Python（Sync Hub + Agent Core + AI 能力网关）+ 自包含 Windows Agent。解压后双击「启动 SeekOne Ultra.bat」，首次填现有智谱 API Key，自动启动 8787 协同中枢与 8788 能力网关，并显示手机配对地址与 6 位配对码；手机配对后点「打开能力工作台」即可使用研究/编程/文件/图片/3D/长期记忆。"
   },
   "mac": {
-    "version": "3.1.1",
-    "versionCode": 311,
-    "url": "https://aka.doubaocdn.com/s/VAcoegcfbW",
-    "arm64Url": "https://aka.doubaocdn.com/s/VAcoegcfbW",
-    "x64Url": "https://aka.doubaocdn.com/s/D4dGqusIDg",
-    "size": 321606953,
-    "arm64Size": 321606953,
-    "x64Size": 326840692,
-    "sha256": "50a5b631a6b930a70972b738798e05991e891827af5b5bf95d24812ccf9aa328",
-    "arm64Sha256": "50a5b631a6b930a70972b738798e05991e891827af5b5bf95d24812ccf9aa328",
-    "x64Sha256": "34d4760cf7248dec802a4fa106106adce6634393c6bdb0bffa652941983691ae",
-    "notes": "v3.1.1：重做“做网页”交付能力，新增花束/花艺主题专属成品网页生成器（原创花束主视觉、商品、定制器、评价与预约表单，支持对话内改稿），Windows 与 macOS 同步；保留内置 229MB 离线语音、AI 助手中心、主题 2.0、网页真交付、电脑接管与软件内更新。"
+    "version": "3.1.2",
+    "versionCode": 312,
+    "url": "https://aka.doubaocdn.com/s/qrZhz4vHDV",
+    "arm64Url": "https://aka.doubaocdn.com/s/qrZhz4vHDV",
+    "x64Url": "https://aka.doubaocdn.com/s/nqd4gqN0SG",
+    "size": 321608775,
+    "arm64Size": 321608775,
+    "x64Size": 326842514,
+    "sha256": "8359b17562c5dbe455af9202d2d6a09c0a9d2a9a4f618097a58a02efaeda96d8",
+    "arm64Sha256": "8359b17562c5dbe455af9202d2d6a09c0a9d2a9a4f618097a58a02efaeda96d8",
+    "x64Sha256": "5fa39a1e5a4f7885d55f560b0a10a55792f7935a859f0d57bec227ccf74979f7",
+    "notes": "v3.1.2：强模型默认 16K 输出预算、空正文自动降档重试并强制输出/交付，新增 reasoning_effort 与 max_completion_tokens 兼容；非预设网页主题交给模型调用 create_webpage 真实生成；语音朗读支持 barge-in 打断；Windows 与 macOS 同步，保留 229MB 离线语音、AI 助手中心与软件内更新。"
   }
 }
