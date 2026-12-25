@@ -1,14 +1,14 @@
 {
   "android": {
-    "version": "9.5.2",
-    "versionCode": 99,
-    "url": "https://aka.doubaocdn.com/s/JJzJ5u2S3z",
-    "sha256": "1bc7aa5c51805b077fec06ea4f95fb4ec124a59ca93d86668e1b2adf40f18e64",
-    "size": 26882956,
-    "xiaomiUrl": "https://aka.doubaocdn.com/s/lUteiezjLT",
-    "xiaomiSha256": "962afbb68bd779254aff8e3e0d9f63e668bf421d2cc7350cd7cf8916291f9524",
-    "xiaomiSize": 26882904,
-    "notes": "v9.5.2（版本代码 99）青青草原主题版：① 桌面端与手机端新增可切换「青青草原」主题皮肤（云朵白 / 夜空蓝 / 草原绿 / 星轨紫蓝），设置中可切换；② 手机端与电脑端统一回答质量规范：先理解意图、自适应深度、不编造未执行结果、模糊需求只问一个最关键问题；③ 新增内置算术核验：复杂算式先算出结果并核对中间步骤，过程与结果保持一致；④ 品牌 Logo 与官网、安卓与 macOS 客户端图标切换为新版星轨 S 图标；Windows 桌面端源码同步更新主题和新图标，Windows 安装包本轮未重打；⑤ 保留 v9.5.1 顶部更新条、手动检查更新修复，以及 GPT-6 对标能力（AI 重绘与扩图、AI 视频、Tripo 3D、远程语义记忆、Linux 命名空间沙箱）。"
+    "version": "9.5.3",
+    "versionCode": 100,
+    "url": "https://aka.doubaocdn.com/s/T4XxOPdXjH",
+    "sha256": "b82b79a9a647367515af1dc843f9bcdceb976a2430b566b16a884b66220d3a0d",
+    "size": 26886196,
+    "xiaomiUrl": "https://aka.doubaocdn.com/s/bR2mkuWsaY",
+    "xiaomiSha256": "81e683711eb142cbab4ac73596fc790c22c9aabc120106bede2f6afd16ef22ee",
+    "xiaomiSize": 26886136,
+    "notes": "v9.5.3（版本代码 100）青青草原手机主题完整版：手机端青青草原主题重做为完整草原场景——蓝天白云与山丘草地背景、你好小羊 / 今天想让我帮你做什么标题、青青草原 · 联动主题徽章、喜羊羊灰太狼与羊羊伙伴群像、磨砂玻璃 Work 工作模式 / 深度研究 / 手机操控卡片与快捷入口、底部磨砂输入区；青青草原设为默认手机主题，右上角「换主题」直达外观与显示，浅色 / 深色 / 跟随系统主题继续保留；保留 v9.5.2 的桌面主题、回答质量规范、内置算术核验与新版星轨 S 图标。"
   },
   "desktop": {
     "version": "2.6.2",
