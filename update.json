@@ -1,26 +1,26 @@
 {
   "android": {
-    "version": "9.7.2",
-    "versionCode": 107,
-    "url": "https://aka.doubaocdn.com/s/ZO1vgmmRk2",
-    "sha256": "1fa66b4d5fd38f0e57dcabf662c5eac63759da0c23358d420f300624c83c4753",
-    "size": 329661289,
-    "xiaomiUrl": "https://aka.doubaocdn.com/s/MaB791USCy",
-    "xiaomiSha256": "e8a8a49f80664cd8a2f3fae147d4e44dbf23a1fcb1f7d6f158c957e5235a6c82",
-    "xiaomiSize": 329661233,
-    "notes": "v9.7.2（版本代码 107）强模型兜底与语音打断版：① 强模型输出预算默认 16K、空正文重试升到 32K，reasoning_effort 首次 medium→重试 low→兜底关闭思考，连续只返回思考过程会自动降档重试并强制输出正文或调用交付工具；② 工具调用碎片按 index 聚合、异常参数自动修复重试；非预设网页主题改由强模型真实调用 create_webpage 生成，不再套通用企业模板；③ 语音新增 64ms 帧持续人声打断，附和短词不误打断；保留花束成品网页、229MB 离线语音、青青草原等主题。"
+    "version": "9.7.3",
+    "versionCode": 108,
+    "url": "https://aka.doubaocdn.com/s/7SK8EaijSX",
+    "sha256": "5ce6e4a99e301e55b37193a5fc39cff5069e2dd283970547c5060fab322c6bff",
+    "size": 329663261,
+    "xiaomiUrl": "https://aka.doubaocdn.com/s/2y6qfa2bSp",
+    "xiaomiSha256": "6a5694795c7f88d07d51dd09fe9962d740a56c5f142b0556adad5daa683ea39f",
+    "xiaomiSize": 329663201,
+    "notes": "v9.7.3（版本代码 108）网页交付校验修复版：① 网页交付自检只认两种真实成果——完整的 create_webpage 工具调用且 html 非空，或回复正文包含完整 HTML 代码块；只写“已生成/点击卡片”的文字描述一律判失败，绝不渲染假卡片；② 失败重试改为硬指令：禁止道歉解释，必须直接调用工具或输出完整 <!DOCTYPE html>…</html> 代码；③ 流式 tool_calls 按 index 聚合 arguments，max_tokens 不低于 16384，网页任务 reasoning_effort=low、必要时关闭思考；④ 自检最多 3 次，仍失败切换纯代码模式（禁用工具、关闭思考、32K 预算）强制输出完整 HTML 并保存为真实文件；保留 229MB 离线语音、青青草原主题与三端能力。"
   },
   "desktop": {
-    "version": "3.1.2",
-    "versionCode": 312,
-    "url": "https://aka.doubaocdn.com/s/kAOZgsTocA",
-    "setupUrl": "https://aka.doubaocdn.com/s/kAOZgsTocA",
-    "portableUrl": "https://aka.doubaocdn.com/s/kAOZgsTocA",
-    "sha256": "41046a20f620340df56f98c92072c7ad3f321f1f8a95043e2d28abb4ddadb729",
-    "exeSha256": "41046a20f620340df56f98c92072c7ad3f321f1f8a95043e2d28abb4ddadb729",
-    "sizeExe": 326077660,
-    "sizePortable": 326077660,
-    "notes": "v3.1.2：强模型默认 16K 输出预算、空正文自动降档重试并强制输出/交付，新增 reasoning_effort 与 max_completion_tokens 兼容；非预设网页主题交给模型调用 create_webpage 真实生成；语音朗读支持 barge-in 打断；Windows 与 macOS 同步，保留 229MB 离线语音、AI 助手中心与软件内更新。"
+    "version": "3.1.3",
+    "versionCode": 313,
+    "url": "https://aka.doubaocdn.com/s/26WFBOugmo",
+    "setupUrl": "https://aka.doubaocdn.com/s/26WFBOugmo",
+    "portableUrl": "https://aka.doubaocdn.com/s/26WFBOugmo",
+    "sha256": "7d9def9ee0d12742bf3d3fdee019af157c1ecc8e8b74651b1476afa29df6924d",
+    "exeSha256": "7d9def9ee0d12742bf3d3fdee019af157c1ecc8e8b74651b1476afa29df6924d",
+    "sizeExe": 326079399,
+    "sizePortable": 326079399,
+    "notes": "v3.1.3：网页交付校验修复——只认真实 create_webpage 或完整 HTML 代码块，“已生成/点击卡片”文字一律判失败且不渲染假卡片；硬指令重试、3 次未通过切纯代码模式强制输出完整 HTML；流式 tool_calls 按 index 聚合、16K 输出预算、网页任务 low 思考；Windows 与 macOS 同步，保留 229MB 离线语音、AI 助手中心与软件内更新。"
   },
   "ultraWindows": {
     "version": "9.1.1",
@@ -30,17 +30,17 @@
     "notes": "Ultra 双端智能体 + AI 能力网关 Windows 一体包 v9.1.1：便携 Python（Sync Hub + Agent Core + AI 能力网关）+ 自包含 Windows Agent。解压后双击「启动 SeekOne Ultra.bat」，首次填现有智谱 API Key，自动启动 8787 协同中枢与 8788 能力网关，并显示手机配对地址与 6 位配对码；手机配对后点「打开能力工作台」即可使用研究/编程/文件/图片/3D/长期记忆。"
   },
   "mac": {
-    "version": "3.1.2",
-    "versionCode": 312,
-    "url": "https://aka.doubaocdn.com/s/qrZhz4vHDV",
-    "arm64Url": "https://aka.doubaocdn.com/s/qrZhz4vHDV",
-    "x64Url": "https://aka.doubaocdn.com/s/nqd4gqN0SG",
-    "size": 321608775,
-    "arm64Size": 321608775,
-    "x64Size": 326842514,
-    "sha256": "8359b17562c5dbe455af9202d2d6a09c0a9d2a9a4f618097a58a02efaeda96d8",
-    "arm64Sha256": "8359b17562c5dbe455af9202d2d6a09c0a9d2a9a4f618097a58a02efaeda96d8",
-    "x64Sha256": "5fa39a1e5a4f7885d55f560b0a10a55792f7935a859f0d57bec227ccf74979f7",
-    "notes": "v3.1.2：强模型默认 16K 输出预算、空正文自动降档重试并强制输出/交付，新增 reasoning_effort 与 max_completion_tokens 兼容；非预设网页主题交给模型调用 create_webpage 真实生成；语音朗读支持 barge-in 打断；Windows 与 macOS 同步，保留 229MB 离线语音、AI 助手中心与软件内更新。"
+    "version": "3.1.3",
+    "versionCode": 313,
+    "url": "https://aka.doubaocdn.com/s/j4NNJD089g",
+    "arm64Url": "https://aka.doubaocdn.com/s/j4NNJD089g",
+    "x64Url": "https://aka.doubaocdn.com/s/pkMrZfdqJK",
+    "size": 321610751,
+    "arm64Size": 321610751,
+    "x64Size": 326844490,
+    "sha256": "974b87a5ecac92965c6f14f978e42069542e3231b5c544d65649063f8f2608cc",
+    "arm64Sha256": "974b87a5ecac92965c6f14f978e42069542e3231b5c544d65649063f8f2608cc",
+    "x64Sha256": "b8e2679637d14bb9cf5117a5c433e39091e7b5ab9afbb3005457b7aedbbcf0fd",
+    "notes": "v3.1.3：网页交付校验修复——只认真实 create_webpage 或完整 HTML 代码块，“已生成/点击卡片”文字一律判失败且不渲染假卡片；硬指令重试、3 次未通过切纯代码模式强制输出完整 HTML；流式 tool_calls 按 index 聚合、16K 输出预算、网页任务 low 思考；Windows 与 macOS 同步，保留 229MB 离线语音、AI 助手中心与软件内更新。"
   }
 }
