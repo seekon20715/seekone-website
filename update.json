@@ -1,14 +1,14 @@
 {
   "android": {
-    "version": "9.5.1",
-    "versionCode": 98,
-    "url": "https://aka.doubaocdn.com/s/zPExoFkUw3",
-    "sha256": "3f9a95be8950047b2c58027c11119252af09cfda7d967fdf12ca71df2ad37918",
-    "size": 26880744,
-    "xiaomiUrl": "https://aka.doubaocdn.com/s/VmTOvcG4Aj",
-    "xiaomiSha256": "1c9867ede509bab6faa4415d9c64c0e2a2b8d449d6977f7ccfd60d5995ef7b26",
-    "xiaomiSize": 26880688,
-    "notes": "更新提示升级：点击“检查更新”后顶部立即弹出新版本更新条；修复自动检查进行中手动检查被忽略的问题；回前台/每5分钟自动检查更新；同步修复小米渠道更新提示。"
+    "version": "9.5.2",
+    "versionCode": 99,
+    "url": "https://aka.doubaocdn.com/s/JJzJ5u2S3z",
+    "sha256": "1bc7aa5c51805b077fec06ea4f95fb4ec124a59ca93d86668e1b2adf40f18e64",
+    "size": 26882956,
+    "xiaomiUrl": "https://aka.doubaocdn.com/s/lUteiezjLT",
+    "xiaomiSha256": "962afbb68bd779254aff8e3e0d9f63e668bf421d2cc7350cd7cf8916291f9524",
+    "xiaomiSize": 26882904,
+    "notes": "v9.5.2（版本代码 99）青青草原主题版：① 桌面端与手机端新增可切换「青青草原」主题皮肤（云朵白 / 夜空蓝 / 草原绿 / 星轨紫蓝），设置中可切换；② 手机端与电脑端统一回答质量规范：先理解意图、自适应深度、不编造未执行结果、模糊需求只问一个最关键问题；③ 新增内置算术核验：复杂算式先算出结果并核对中间步骤，过程与结果保持一致；④ 品牌 Logo 与官网、Windows 桌面端 / macOS 桌面端图标全面切换为新版星轨 S 图标；⑤ 保留 v9.5.1 顶部更新条、手动检查更新修复，以及 GPT-6 对标能力（AI 重绘与扩图、AI 视频、Tripo 3D、远程语义记忆、Linux 命名空间沙箱）。"
   },
   "desktop": {
     "version": "2.6.2",
@@ -26,17 +26,17 @@
     "notes": "Ultra 双端智能体 + AI 能力网关 Windows 一体包 v9.1.1：便携 Python（Sync Hub + Agent Core + AI 能力网关）+ 自包含 Windows Agent。解压后双击「启动 SeekOne Ultra.bat」，首次填现有智谱 API Key，自动启动 8787 协同中枢与 8788 能力网关，并显示手机配对地址与 6 位配对码；手机配对后点「打开能力工作台」即可使用研究/编程/文件/图片/3D/长期记忆。"
   },
   "mac": {
-    "version": "2.7.0",
-    "versionCode": 270,
-    "url": "https://aka.doubaocdn.com/s/fWTU2nJkkQ",
-    "arm64Url": "https://aka.doubaocdn.com/s/fWTU2nJkkQ",
-    "x64Url": "https://aka.doubaocdn.com/s/qEPVi8hlgs",
-    "size": 122660317,
-    "arm64Size": 122660317,
-    "x64Size": 128745243,
-    "sha256": "c8871b0cc88c4c5e9ffe167fe31328273e71f8cfbfa7cc0b8fb64e6adc17d4e7",
-    "arm64Sha256": "c8871b0cc88c4c5e9ffe167fe31328273e71f8cfbfa7cc0b8fb64e6adc17d4e7",
-    "x64Sha256": "6505d7204d231481306c72a84a20c6725d0602f59b728cbb6ce5093f5f216502",
-    "notes": "v2.7.0 macOS 原生桌面第三方应用：Apple 芯片（arm64）与 Intel（x64）双版本，独立 .app 应用窗口与 Dock 图标；新增 macOS 原生电脑操控（截图、点击、输入、滚动、打开应用、多步批处理、窗口列表）、zsh 命令执行与危险命令拦截；适配 macOS 菜单栏、辅助功能与屏幕录制权限引导。未做 Apple 公证，首次打开请右键「打开」，或在终端执行 xattr -dr com.apple.quarantine /Applications/SeekOne.app。"
+    "version": "2.7.1",
+    "versionCode": 271,
+    "url": "https://aka.doubaocdn.com/s/cKB1bMZ6aF",
+    "arm64Url": "https://aka.doubaocdn.com/s/cKB1bMZ6aF",
+    "x64Url": "https://aka.doubaocdn.com/s/pQWd9PpczJ",
+    "size": 122663331,
+    "arm64Size": 122663331,
+    "x64Size": 128748266,
+    "sha256": "6b4f1f94bee2cea19693b093db877308cba95a901f11825e271fa3ee125d14c1",
+    "arm64Sha256": "6b4f1f94bee2cea19693b093db877308cba95a901f11825e271fa3ee125d14c1",
+    "x64Sha256": "2559fc91f212d592f018054982e9215c13ee3423406491e122308d0cf136cbdf",
+    "notes": "v2.7.1 青青草原主题版：新增桌面端可切换「青青草原」主题皮肤（深色 → 浅色 → 青青草原循环），统一回答质量规范与内置算术核验；品牌图标与登录 Logo 切换为新版星轨 S 图标；保留 macOS 原生电脑操控、zsh、语音与文件工作台全部能力。未做 Apple 公证，首次打开请右键「打开」，或终端执行 xattr -dr com.apple.quarantine /Applications/SeekOne.app。"
   }
 }
