@@ -13,12 +13,12 @@
   "desktop": {
     "version": "3.0.0",
     "versionCode": 300,
-    "url": "https://aka.doubaocdn.com/s/nOp3cgveYu",
-    "setupUrl": "https://aka.doubaocdn.com/s/nOp3cgveYu",
-    "portableUrl": "https://aka.doubaocdn.com/s/Tf0AONEwWy",
-    "sha256": "5b2b086b8f615a63431dc03772d26bf8d541add7e0436019993ea239e3dc80f9",
-    "exeSha256": "0cc9d7734a9d9bf69f76a3e924283a0c9f584b8f42b689cc163110c8e8a7a488",
-    "sizeExe": 110566067,
+    "url": "https://aka.doubaocdn.com/s/smA4ftiF1L",
+    "setupUrl": "https://aka.doubaocdn.com/s/smA4ftiF1L",
+    "portableUrl": "https://aka.doubaocdn.com/s/5XlcmFGjto",
+    "sha256": "874b2f5ca827a579db6f1af8be9579820c1eded7c12b55a4d3387bdd9e38cb3c",
+    "exeSha256": "b3982e2f68c69c4a2fedde593ad7fc3d5ac40a278bf24b80375b5d140129b828",
+    "sizeExe": 110563168,
     "notes": "v3.0.0 三端体验重构版：全新桌面首页与 AI 助手中心（10 位专属智能体），重做设置中心（通用 / AI 助手 / 语音 / 搜索 / 数据 / 隐私 / 关于），新增浅色 / 深色 / 青青草原 / 跟随系统主题、6 种强调色与新对话默认模式，移除无关的手机快捷指令、Astra 训练与 iOS 主屏入口；保留 v2.8.1 网页真交付、软件内检查更新与电脑接管。Windows 便携版双击即用，应用内更新自动下载便携包解压替换。"
   },
   "ultraWindows": {
@@ -31,15 +31,15 @@
   "mac": {
     "version": "3.0.0",
     "versionCode": 300,
-    "url": "https://aka.doubaocdn.com/s/MPNsVUtvZV",
-    "arm64Url": "https://aka.doubaocdn.com/s/MPNsVUtvZV",
-    "x64Url": "https://aka.doubaocdn.com/s/6gKlF18XpK",
-    "size": 118785768,
-    "arm64Size": 118785768,
-    "x64Size": 122933616,
-    "sha256": "a5902d951cba141ef96510e9323fb669fb187f17d0f0f2524dda184d06221ec2",
-    "arm64Sha256": "a5902d951cba141ef96510e9323fb669fb187f17d0f0f2524dda184d06221ec2",
-    "x64Sha256": "7fb05c442926a3e5199b91609ff2ee6c4d6c186ffe901e0a3d72288049d47adc",
+    "url": "https://aka.doubaocdn.com/s/CuE1vHVi6k",
+    "arm64Url": "https://aka.doubaocdn.com/s/CuE1vHVi6k",
+    "x64Url": "https://aka.doubaocdn.com/s/081HTrYH3M",
+    "size": 118785832,
+    "arm64Size": 118785832,
+    "x64Size": 122933680,
+    "sha256": "6aa7bf79401bdf2c90bec035002e07985e62662623214cf593a7fa16d2fa5e58",
+    "arm64Sha256": "6aa7bf79401bdf2c90bec035002e07985e62662623214cf593a7fa16d2fa5e58",
+    "x64Sha256": "e17c20779f1d95bce350f7b500f4d976aeb12caba5e4b6eb739010f03a46a385",
     "notes": "v3.0.0 三端体验重构版：全新首页与 AI 助手中心（10 位专属智能体），重做设置中心（通用 / AI 助手 / 语音 / 搜索 / 数据 / 隐私 / 关于），新增浅色 / 深色 / 青青草原 / 跟随系统主题、6 种强调色与新对话默认模式，移除无关的手机快捷指令、Astra 训练与 iOS 主屏入口；保留 v2.8.1 网页真交付、软件内检查更新与自动替换 /Applications/SeekOne.app；未做 Apple 公证，首次打开请右键「打开」，或终端执行 xattr -dr com.apple.quarantine /Applications/SeekOne.app。"
   }
 }
