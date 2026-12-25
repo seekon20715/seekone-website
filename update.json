@@ -18,7 +18,7 @@
     "portableUrl": "https://aka.doubaocdn.com/s/hwKwS9gbMZ",
     "sha256": "b2327559da86bf5999fea75e14d0c010d5694e201db2f5a58525772829443ec8",
     "exeSha256": "2dfddfdeb111739c8a4ad76e0c5024739cc8c61efcd6cb20abc21b5f9938d1a4",
-    "sizeExe": 106252312,
+    "sizeExe": 110558071,
     "notes": "v2.8.0 网页交付与更新修复版：修复做网页/文件任务只思考不交付的问题，新增内置做网页技能与预览/下载卡片；修复电脑端更新源失效和 macOS 无法检查更新的问题，Windows 与 macOS 均支持软件内检查更新、顶部弹出更新条、下载并安装新版；同步青青草原主题与 2.7.1 全部能力。Windows 便携版双击即用，应用内更新自动下载便携包解压替换。"
   },
   "ultraWindows": {
