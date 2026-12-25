@@ -2,13 +2,13 @@
   "android": {
     "version": "9.7.4",
     "versionCode": 109,
-    "url": "https://aka.doubaocdn.com/s/yiD6a8ZVrU",
-    "sha256": "dc14ae0e1ff8f7fa36d87248a4b20e37577eedc8c0d42c6d474a507aa66dec29",
-    "size": 329665997,
-    "xiaomiUrl": "https://aka.doubaocdn.com/s/0DXVzWkel2",
-    "xiaomiSha256": "ce4355e1e50c8fe4dd8d4d1a6b0a79838b58b54da907fa6f8fadab727f1c11c2",
-    "xiaomiSize": 329665937,
-    "notes": "v9.7.4（版本代码 109）网页任务隔离与主题校验修复版：① 网页快通道只在用户明确指定“咖啡/预设模板/用模板”时启用，其他网页请求必须进入模型与 create_webpage 真交付校验；② 新网页任务在 buildMessages 后隔离旧对话与旧咖啡上下文，仅“改一下/继续/上一个/刚才那个网页/在这个基础上改”等明确指令继承上下文；③ 新增 webTaskCoreEntity / webHtmlMatchesTaskTopic 主题一致性校验，交付内容与用户核心实体不符时判失败并强制重生成；④ create_webpage 记录 assistantId/msgId，webMessageArtifactsHTML 只渲染当前消息 artifact；⑤ 新增 normalizeWebSpeechText 语音术语纠错（create a webpage→create_webpage、DLT/doctype→<!DOCTYPE html>、HTM→HTML）；官方与小米渠道 APK 同源，保留 229MB 离线语音、青青草原主题与软件内更新。"
+    "url": "https://aka.doubaocdn.com/s/NbQ7bVuxqa",
+    "sha256": "ba88d34831df10b1eee51afc28584b8a14eff3a2aa21ce583285d1b206ecd05c",
+    "size": 329671509,
+    "xiaomiUrl": "https://aka.doubaocdn.com/s/7s0v8AYMTs",
+    "xiaomiSha256": "139ad8801c99610b5f2077f25148f760233ec2b240dde6e8a30121084fdd3f71",
+    "xiaomiSize": 329671449,
+    "notes": "v9.7.4（版本代码 109）网页任务隔离与主题校验修复版：① 网页快通道只在用户明确指定“咖啡/预设模板/用模板”时启用，其他网页请求必须进入模型与 create_webpage 真交付校验；② 新网页任务在 buildMessages 后隔离旧对话与旧咖啡上下文，仅“改一下/继续/上一个/刚才那个网页/在这个基础上改”等明确指令继承上下文；③ 新增 webTaskCoreEntity / webHtmlMatchesTaskTopic 主题一致性校验，交付内容与用户核心实体不符时判失败并强制重生成；④ create_webpage 记录 assistantId/msgId，webMessageArtifactsHTML 只渲染当前消息 artifact；⑤ 新增 normalizeWebSpeechText 语音术语纠错（create a webpage→create_webpage、DLT/doctype→<!DOCTYPE html>、HTM→HTML）；⑥ 自用/自带 Key 模式直接走模型，不被云端网关拦截；免费通道 429/1305 繁忙时先退避再切备用免费引擎；⑦ HTML 解析取最后一个 </html> 防截断，超长上下文裁剪保留任务交接摘要；官方与小米渠道 APK 同源，保留 229MB 离线语音、青青草原主题与软件内更新。"
   },
   "desktop": {
     "version": "3.1.3",
