@@ -1,25 +1,25 @@
 {
   "android": {
-    "version": "9.5.5",
-    "versionCode": 102,
-    "url": "https://aka.doubaocdn.com/s/YVbpAjHye5",
-    "sha256": "12dcee9f3d406be056b167260985b205402594d316cb824cf2fb833abcd0b899",
-    "size": 26902092,
-    "xiaomiUrl": "https://aka.doubaocdn.com/s/a5MtTo9mQf",
-    "xiaomiSha256": "a2c2a6a34d6d8200c97693d91fbde098b2e5105de16b266ec745f3e88d658b59",
-    "xiaomiSize": 26902040,
-    "notes": "v9.5.5（版本代码 102）网页交付与更新修复版：普通对话里让 SeekOne 做网页/文档/表格/PPT 时交付工具全模式真实注入，新增内置「做网页」技能，直接生成完整响应式单文件 HTML 并在对话内显示预览与下载卡片，不再只思考不出成果；交付与代码任务自动走快速非引擎避免思考超时；检查更新改走 4 个可用源优先，手动检查不再卡顿，小米渠道版也能在 App 内检查更新并在顶部弹出更新条；保留 v9.5.4 抖音发消息位置图与青青草原主题等全部能力。"
+    "version": "9.5.6",
+    "versionCode": 103,
+    "url": "https://aka.doubaocdn.com/s/YOelRuhKeV",
+    "sha256": "6ef7325de7b69b68e461ad26f6e6fecfc3b7773c4256b39c5fc897e49d457c04",
+    "size": 26908516,
+    "xiaomiUrl": "https://aka.doubaocdn.com/s/xXTdSjwCCH",
+    "xiaomiSha256": "52394865821b3c952b5504ea7e011bf8b3c3ef98ed165c6813cd319ed8baefdf",
+    "xiaomiSize": 26908456,
+    "notes": "v9.5.6（版本代码 103）网页真交付修复版：做网页/改网页现在在进入智能任务表单、登录/网关校验和模型调用之前，直接由内置网页技能处理，没网、没登录、网关异常、任何模式都能秒出完整单文件 HTML 并显示预览/下载卡片，不再只思考、做一半或没有交付；支持在原网页上改稿，加价格表/预约表单/客户评价/常见问题/团队介绍，或换商务/科技/国潮/极简/暗黑/蓝/红/绿/粉等风格，每次修改自动生成新版并保留旧版；新主题按描述生成标题与内容，提到预约/价格/评价/FAQ 自动加对应区块；保留 v9.5.5 检查更新四源与小米渠道更新能力。"
   },
   "desktop": {
-    "version": "2.8.0",
-    "versionCode": 280,
-    "url": "https://aka.doubaocdn.com/s/6sqNlToKmb",
-    "setupUrl": "https://aka.doubaocdn.com/s/6sqNlToKmb",
-    "portableUrl": "https://aka.doubaocdn.com/s/hwKwS9gbMZ",
-    "sha256": "b2327559da86bf5999fea75e14d0c010d5694e201db2f5a58525772829443ec8",
-    "exeSha256": "2dfddfdeb111739c8a4ad76e0c5024739cc8c61efcd6cb20abc21b5f9938d1a4",
-    "sizeExe": 110558071,
-    "notes": "v2.8.0 网页交付与更新修复版：修复做网页/文件任务只思考不交付的问题，新增内置做网页技能与预览/下载卡片；修复电脑端更新源失效和 macOS 无法检查更新的问题，Windows 与 macOS 均支持软件内检查更新、顶部弹出更新条、下载并安装新版；同步青青草原主题与 2.7.1 全部能力。Windows 便携版双击即用，应用内更新自动下载便携包解压替换。"
+    "version": "2.8.1",
+    "versionCode": 281,
+    "url": "https://aka.doubaocdn.com/s/k0C2du1bLa",
+    "setupUrl": "https://aka.doubaocdn.com/s/k0C2du1bLa",
+    "portableUrl": "https://aka.doubaocdn.com/s/0TQ1oFMlSp",
+    "sha256": "cdb1c9679293ae413f7a86f95a41e474c8a829c6c6444f850dd244876af21c67",
+    "exeSha256": "2565568ac70a820b49cdc48e67ca30b28488fc3b29a4e24b82c8021f8d860d6b",
+    "sizeExe": 110563775,
+    "notes": "v2.8.1 网页真交付修复版：做网页/改网页直接由内置网页技能处理，不等模型、不等登录/网关，没网也能秒出完整单文件 HTML 并显示预览/下载卡片；支持改稿加价格表/预约/评价/FAQ/团队或换配色风格，每次生成新版并保留旧版；新主题按描述生成内容并自动加对应区块；保留 v2.8.0 的 Windows/macOS 更新能力。Windows 便携版双击即用，应用内更新自动下载便携包解压替换。"
   },
   "ultraWindows": {
     "version": "9.1.1",
@@ -29,17 +29,17 @@
     "notes": "Ultra 双端智能体 + AI 能力网关 Windows 一体包 v9.1.1：便携 Python（Sync Hub + Agent Core + AI 能力网关）+ 自包含 Windows Agent。解压后双击「启动 SeekOne Ultra.bat」，首次填现有智谱 API Key，自动启动 8787 协同中枢与 8788 能力网关，并显示手机配对地址与 6 位配对码；手机配对后点「打开能力工作台」即可使用研究/编程/文件/图片/3D/长期记忆。"
   },
   "mac": {
-    "version": "2.8.0",
-    "versionCode": 280,
-    "url": "https://aka.doubaocdn.com/s/E1JN2aZSla",
-    "arm64Url": "https://aka.doubaocdn.com/s/E1JN2aZSla",
-    "x64Url": "https://aka.doubaocdn.com/s/rF6WM0PNDr",
-    "size": 118776177,
-    "arm64Size": 118776177,
-    "x64Size": 122924025,
-    "sha256": "923228dde43585ffc74038bf8460c49d2f727dce7c38290c9c6af9ac0b294126",
-    "arm64Sha256": "923228dde43585ffc74038bf8460c49d2f727dce7c38290c9c6af9ac0b294126",
-    "x64Sha256": "81b2491991f340001095ea47df2dd82933e143cd49d2cd97d2d87c14feca1a1b",
-    "notes": "v2.8.0 网页交付与更新修复版：修复做网页/文件任务只思考不交付的问题，新增内置做网页技能与预览/下载卡片；macOS 端现支持软件内检查更新、顶部弹出更新条、下载新版 zip 并自动替换 /Applications/SeekOne.app（无写入权限时运行下载目录中的新版）；同步青青草原主题与 2.7.1 全部能力。未做 Apple 公证，首次打开请右键「打开」，或终端执行 xattr -dr com.apple.quarantine /Applications/SeekOne.app。"
+    "version": "2.8.1",
+    "versionCode": 281,
+    "url": "https://aka.doubaocdn.com/s/lMzb5Vlnu7",
+    "arm64Url": "https://aka.doubaocdn.com/s/lMzb5Vlnu7",
+    "x64Url": "https://aka.doubaocdn.com/s/UXxhImeVTH",
+    "size": 118781926,
+    "arm64Size": 118781926,
+    "x64Size": 122929774,
+    "sha256": "df489480ae3140f45ca9e1980e3dd046dffe041b7bb7bed5d3f3a79b53fe75c5",
+    "arm64Sha256": "df489480ae3140f45ca9e1980e3dd046dffe041b7bb7bed5d3f3a79b53fe75c5",
+    "x64Sha256": "43ff8b0d9d7f91359367574cee5a82ae896943ec5bad774114476c84ea8b71d7",
+    "notes": "v2.8.1 网页真交付修复版：做网页/改网页直接由内置网页技能处理，不等模型、不等登录/网关，没网也能秒出完整单文件 HTML 并显示预览/下载卡片；支持改稿加价格表/预约/评价/FAQ/团队或换配色风格，每次生成新版并保留旧版；保留 v2.8.0 的软件内检查更新、顶部更新条与自动替换 /Applications/SeekOne.app；未做 Apple 公证，首次打开请右键「打开」，或终端执行 xattr -dr com.apple.quarantine /Applications/SeekOne.app。"
   }
 }
