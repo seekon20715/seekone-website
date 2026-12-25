@@ -1,25 +1,25 @@
 {
   "android": {
-    "version": "9.5.6",
-    "versionCode": 103,
-    "url": "https://aka.doubaocdn.com/s/YOelRuhKeV",
-    "sha256": "6ef7325de7b69b68e461ad26f6e6fecfc3b7773c4256b39c5fc897e49d457c04",
-    "size": 26908516,
-    "xiaomiUrl": "https://aka.doubaocdn.com/s/xXTdSjwCCH",
-    "xiaomiSha256": "52394865821b3c952b5504ea7e011bf8b3c3ef98ed165c6813cd319ed8baefdf",
-    "xiaomiSize": 26908456,
-    "notes": "v9.5.6（版本代码 103）网页真交付修复版：做网页/改网页现在在进入智能任务表单、登录/网关校验和模型调用之前，直接由内置网页技能处理，没网、没登录、网关异常、任何模式都能秒出完整单文件 HTML 并显示预览/下载卡片，不再只思考、做一半或没有交付；支持在原网页上改稿，加价格表/预约表单/客户评价/常见问题/团队介绍，或换商务/科技/国潮/极简/暗黑/蓝/红/绿/粉等风格，每次修改自动生成新版并保留旧版；新主题按描述生成标题与内容，提到预约/价格/评价/FAQ 自动加对应区块；保留 v9.5.5 检查更新四源与小米渠道更新能力。"
+    "version": "9.6.0",
+    "versionCode": 104,
+    "url": "https://aka.doubaocdn.com/s/lI9jirgzMC",
+    "sha256": "0d28ed3dbdaf7287d7f35d5587c1aae4a82394fad6f6d803b1bb29622c1604c1",
+    "size": 26914888,
+    "xiaomiUrl": "https://aka.doubaocdn.com/s/q04ZlnbXc0",
+    "xiaomiSha256": "5c385ed2fb2827ff2fdc7ead6c5f0d8051ecaf3ab7f3472832615b8966d45692",
+    "xiaomiSize": 26914828,
+    "notes": "v9.6.0（版本代码 104）三端体验重构版：新增 AI 助手中心，10 位专属智能体（写作/学习辅导/编程/翻译/生活管家/数据分析/旅行规划/设计顾问/短视频文案/通用），独立角色设定与开场示例，首页与设置一键启用，角色设定真实注入每轮对话；设置页重做，新增 6 种强调色、新对话默认模式，移除不相关的 iOS 主屏与快捷指令入口；保留 v9.5.6 网页真交付与原网页改稿能力。"
   },
   "desktop": {
-    "version": "2.8.1",
-    "versionCode": 281,
-    "url": "https://aka.doubaocdn.com/s/k0C2du1bLa",
-    "setupUrl": "https://aka.doubaocdn.com/s/k0C2du1bLa",
-    "portableUrl": "https://aka.doubaocdn.com/s/0TQ1oFMlSp",
-    "sha256": "cdb1c9679293ae413f7a86f95a41e474c8a829c6c6444f850dd244876af21c67",
-    "exeSha256": "2565568ac70a820b49cdc48e67ca30b28488fc3b29a4e24b82c8021f8d860d6b",
-    "sizeExe": 110563775,
-    "notes": "v2.8.1 网页真交付修复版：做网页/改网页直接由内置网页技能处理，不等模型、不等登录/网关，没网也能秒出完整单文件 HTML 并显示预览/下载卡片；支持改稿加价格表/预约/评价/FAQ/团队或换配色风格，每次生成新版并保留旧版；新主题按描述生成内容并自动加对应区块；保留 v2.8.0 的 Windows/macOS 更新能力。Windows 便携版双击即用，应用内更新自动下载便携包解压替换。"
+    "version": "3.0.0",
+    "versionCode": 300,
+    "url": "https://aka.doubaocdn.com/s/nOp3cgveYu",
+    "setupUrl": "https://aka.doubaocdn.com/s/nOp3cgveYu",
+    "portableUrl": "https://aka.doubaocdn.com/s/Tf0AONEwWy",
+    "sha256": "5b2b086b8f615a63431dc03772d26bf8d541add7e0436019993ea239e3dc80f9",
+    "exeSha256": "0cc9d7734a9d9bf69f76a3e924283a0c9f584b8f42b689cc163110c8e8a7a488",
+    "sizeExe": 110566067,
+    "notes": "v3.0.0 三端体验重构版：全新桌面首页与 AI 助手中心（10 位专属智能体），重做设置中心（通用 / AI 助手 / 语音 / 搜索 / 数据 / 隐私 / 关于），新增浅色 / 深色 / 青青草原 / 跟随系统主题、6 种强调色与新对话默认模式，移除无关的手机快捷指令、Astra 训练与 iOS 主屏入口；保留 v2.8.1 网页真交付、软件内检查更新与电脑接管。Windows 便携版双击即用，应用内更新自动下载便携包解压替换。"
   },
   "ultraWindows": {
     "version": "9.1.1",
@@ -29,17 +29,17 @@
     "notes": "Ultra 双端智能体 + AI 能力网关 Windows 一体包 v9.1.1：便携 Python（Sync Hub + Agent Core + AI 能力网关）+ 自包含 Windows Agent。解压后双击「启动 SeekOne Ultra.bat」，首次填现有智谱 API Key，自动启动 8787 协同中枢与 8788 能力网关，并显示手机配对地址与 6 位配对码；手机配对后点「打开能力工作台」即可使用研究/编程/文件/图片/3D/长期记忆。"
   },
   "mac": {
-    "version": "2.8.1",
-    "versionCode": 281,
-    "url": "https://aka.doubaocdn.com/s/lMzb5Vlnu7",
-    "arm64Url": "https://aka.doubaocdn.com/s/lMzb5Vlnu7",
-    "x64Url": "https://aka.doubaocdn.com/s/UXxhImeVTH",
-    "size": 118781926,
-    "arm64Size": 118781926,
-    "x64Size": 122929774,
-    "sha256": "df489480ae3140f45ca9e1980e3dd046dffe041b7bb7bed5d3f3a79b53fe75c5",
-    "arm64Sha256": "df489480ae3140f45ca9e1980e3dd046dffe041b7bb7bed5d3f3a79b53fe75c5",
-    "x64Sha256": "43ff8b0d9d7f91359367574cee5a82ae896943ec5bad774114476c84ea8b71d7",
-    "notes": "v2.8.1 网页真交付修复版：做网页/改网页直接由内置网页技能处理，不等模型、不等登录/网关，没网也能秒出完整单文件 HTML 并显示预览/下载卡片；支持改稿加价格表/预约/评价/FAQ/团队或换配色风格，每次生成新版并保留旧版；保留 v2.8.0 的软件内检查更新、顶部更新条与自动替换 /Applications/SeekOne.app；未做 Apple 公证，首次打开请右键「打开」，或终端执行 xattr -dr com.apple.quarantine /Applications/SeekOne.app。"
+    "version": "3.0.0",
+    "versionCode": 300,
+    "url": "https://aka.doubaocdn.com/s/MPNsVUtvZV",
+    "arm64Url": "https://aka.doubaocdn.com/s/MPNsVUtvZV",
+    "x64Url": "https://aka.doubaocdn.com/s/6gKlF18XpK",
+    "size": 118785768,
+    "arm64Size": 118785768,
+    "x64Size": 122933616,
+    "sha256": "a5902d951cba141ef96510e9323fb669fb187f17d0f0f2524dda184d06221ec2",
+    "arm64Sha256": "a5902d951cba141ef96510e9323fb669fb187f17d0f0f2524dda184d06221ec2",
+    "x64Sha256": "7fb05c442926a3e5199b91609ff2ee6c4d6c186ffe901e0a3d72288049d47adc",
+    "notes": "v3.0.0 三端体验重构版：全新首页与 AI 助手中心（10 位专属智能体），重做设置中心（通用 / AI 助手 / 语音 / 搜索 / 数据 / 隐私 / 关于），新增浅色 / 深色 / 青青草原 / 跟随系统主题、6 种强调色与新对话默认模式，移除无关的手机快捷指令、Astra 训练与 iOS 主屏入口；保留 v2.8.1 网页真交付、软件内检查更新与自动替换 /Applications/SeekOne.app；未做 Apple 公证，首次打开请右键「打开」，或终端执行 xattr -dr com.apple.quarantine /Applications/SeekOne.app。"
   }
 }
