@@ -1,14 +1,14 @@
 {
   "android": {
-    "version": "9.5.3",
-    "versionCode": 100,
-    "url": "https://aka.doubaocdn.com/s/T4XxOPdXjH",
-    "sha256": "b82b79a9a647367515af1dc843f9bcdceb976a2430b566b16a884b66220d3a0d",
-    "size": 26886196,
-    "xiaomiUrl": "https://aka.doubaocdn.com/s/bR2mkuWsaY",
-    "xiaomiSha256": "81e683711eb142cbab4ac73596fc790c22c9aabc120106bede2f6afd16ef22ee",
-    "xiaomiSize": 26886136,
-    "notes": "v9.5.3（版本代码 100）青青草原手机主题完整版：手机端青青草原主题重做为完整草原场景——蓝天白云与山丘草地背景、你好小羊 / 今天想让我帮你做什么标题、青青草原 · 联动主题徽章、喜羊羊灰太狼与羊羊伙伴群像、磨砂玻璃 Work 工作模式 / 深度研究 / 手机操控卡片与快捷入口、底部磨砂输入区；青青草原设为默认手机主题，右上角「换主题」直达外观与显示，浅色 / 深色 / 跟随系统主题继续保留；保留 v9.5.2 的桌面主题、回答质量规范、内置算术核验与新版星轨 S 图标。"
+    "version": "9.5.4",
+    "versionCode": 101,
+    "url": "https://aka.doubaocdn.com/s/aWFDU2P4Co",
+    "sha256": "31c4dd80adfea47e597962aef4e9f91d6c496ab2f5691dac9822d708c8c524e5",
+    "size": 26887880,
+    "xiaomiUrl": "https://aka.doubaocdn.com/s/GcW1sPlvEU",
+    "xiaomiSha256": "993ee856f8dadcbe332a412f3424b89b4f83a7e4f38c4d5ca2a6996e0ca8942c",
+    "xiaomiSize": 26887824,
+    "notes": "v9.5.4（版本代码 101）抖音发消息操控加强版：手机操控内置抖音发消息固定位置图——主界面底部第4个「消息」、消息页会话行、右上角「搜索」→「用户」Tab→同名用户、个人主页「关注」右侧「发私信 / 发消息」、聊天页底部「发送消息 / 说点什么」输入条（先点「回话」）及输入条同一行最右侧「发送」；原生抖音定位直接遍历无障碍树并核对输入/发送结果，不再盲点屏幕右下角；保留 v9.5.3 青青草原手机主题完整版与 GPT-6 对标能力。"
   },
   "desktop": {
     "version": "2.6.2",
