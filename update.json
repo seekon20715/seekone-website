@@ -1,14 +1,14 @@
 {
   "android": {
-    "version": "9.4.1",
-    "versionCode": 96,
-    "url": "https://aka.doubaocdn.com/s/CVPhuMHgfS",
-    "sha256": "f8b15045a5bc8d8bdd475c17a185bab370b4e820cc6399b4348ab004f0646717",
-    "size": 26877404,
-    "xiaomiUrl": "https://aka.doubaocdn.com/s/ZlSrwjv4cp",
-    "xiaomiSha256": "2529531f6f64950379556086fe398ad39ab8df97ab0f4d1437afbbec5cf33062",
-    "xiaomiSize": 26877348,
-    "notes": "v9.4.1（版本代码 96）商店送审与技能栏修正版：① 修复技能栏在按住说话模式下挤压语音按钮，技能入口与语音输入同屏可见；② 系统语音识别/朗读优先，不可用时回退内置语音；③ 抖音私信值守与“回最新私信”按读取→生成→发送→核验执行，未核验成功不谎称完成；④ 一句话打开常见 App、系统设置、拨号盘和短信编辑页，拨号/短信均不自动呼出或发送；⑤ 提供小米商店渠道包，移除外部 APK 安装与全量应用列表权限，商店渠道通过小米应用商店更新。"
+    "version": "9.5.0",
+    "versionCode": 97,
+    "url": "https://aka.doubaocdn.com/s/wHzUX13U9s",
+    "sha256": "d622c41927903ec68ca07af1ef6a07e93a614b789d14347b0aa8f4d2aec54660",
+    "size": 26880040,
+    "xiaomiUrl": "https://aka.doubaocdn.com/s/dJRRO1M5HA",
+    "xiaomiSha256": "73a27f5515191cfbd31cb0f7f4e47a0f080021f815e39339d25e49be281d7489",
+    "xiaomiSize": 26879984,
+    "notes": "v9.5.0（版本代码 97）GPT-6 对标能力补齐版：工作台新增 AI 生成式局部重绘与扩图（蒙版外保留原图像素）、AI 视频工作室（文生/图生视频，异步生成、在线播放与保存）、Tripo AI 高精度 3D 生成入口；长期记忆接入远程 embedding-3 语义向量并支持失败自动降级本地；代码沙箱升级 Linux 命名空间隔离（隐藏 /home 与 /tmp、切断网络）；网关新增服务端语音识别/合成代理；修复工作台图片放大/扩图与移动端入口细节。视频生成、高精度 3D 与语音代理需网关配置对应服务密钥，未配置时会明确提示，不伪造结果。"
   },
   "desktop": {
     "version": "2.6.2",
