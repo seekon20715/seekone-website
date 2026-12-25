@@ -530,10 +530,10 @@ h1 .grad{background:linear-gradient(100deg,#2F9E63 0%,#58B76A 42%,#3D8BDA 78%,#5
 .qq-collab-txt span{font-size:11.5px;color:#4F6582;font-weight:500;margin-top:2px}
 .qq-collab-tag{font-size:10.5px;font-weight:700;color:#fff;background:linear-gradient(135deg,#2F9E63,#58B76A);border-radius:999px;padding:5px 10px;margin-left:4px;letter-spacing:.05em;box-shadow:0 4px 10px -4px rgba(47,158,99,.7)}
 /* meadow banner */
-.qq-meadow{position:relative;max-width:1080px;height:318px;margin:30px auto 0;border-radius:32px;overflow:hidden;border:4px solid #FFFFFF;box-shadow:0 30px 70px -34px rgba(20,38,79,.55);background:#DDF4FF;text-align:left;opacity:1!important;transform:none!important}
+.qq-meadow{position:relative;max-width:1080px;height:auto;aspect-ratio:2321/1016;margin:30px auto 0;border-radius:32px;overflow:hidden;border:4px solid #FFFFFF;box-shadow:0 30px 70px -34px rgba(20,38,79,.55);background:#DDF4FF;text-align:left;opacity:1!important;transform:none!important}
 .qq-meadow::after{content:"";position:absolute;inset:0;border-radius:28px;box-shadow:inset 0 0 0 1px rgba(20,38,79,.08);pointer-events:none}
-.qq-meadow-art{position:absolute;inset:0;width:100%;height:100%}
-.qq-meadow-copy{position:absolute;z-index:2;left:30px;top:26px;width:min(410px,46%);background:rgba(255,255,255,.84);backdrop-filter:blur(10px);border:1px solid rgba(20,38,79,.09);border-radius:22px;padding:18px 20px;box-shadow:0 18px 44px -28px rgba(20,38,79,.5)}
+.qq-meadow-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.qq-meadow-copy{position:absolute;z-index:2;left:26px;top:50%;transform:translateY(-50%);width:min(372px,37%);background:rgba(255,255,255,.86);backdrop-filter:blur(12px);border:1px solid rgba(20,38,79,.09);border-radius:22px;padding:17px 18px;box-shadow:0 18px 44px -28px rgba(20,38,79,.5)}
 .qq-meadow-kicker{font-family:var(--font-en);font-size:10.5px;font-weight:700;letter-spacing:.16em;color:#2F855A;display:inline-block}
 .qq-meadow-copy h3{font-size:clamp(20px,2.6vw,30px);line-height:1.18;letter-spacing:-.03em;color:#14264F;margin-top:8px;font-weight:750}
 .qq-meadow-copy p{font-size:12.5px;line-height:1.7;color:#4D607C;margin-top:8px}
@@ -625,8 +625,9 @@ footer{border-top-color:rgba(63,158,88,.18);background:rgba(255,255,255,.45)}
 .qq-legal-note{font-size:11px;color:#7D8CA5;line-height:1.7;margin-top:10px;max-width:620px}
 .mobile-cta .btn-dark{background:linear-gradient(135deg,#2F9E63,#58B76A)}
 @media (max-width:1080px){
-  .qq-meadow{height:300px}
-  .qq-meadow-copy{width:46%;left:22px;top:18px;padding:15px 16px}
+  .qq-meadow{aspect-ratio:2321/1016}
+  .qq-meadow-copy{width:37%;left:18px;padding:13px 14px}
+  .qq-meadow-copy p{font-size:11px;line-height:1.6}
   .qq-meadow-copy p{font-size:11.5px}
 }
 @media (max-width:760px){
@@ -635,9 +636,9 @@ footer{border-top-color:rgba(63,158,88,.18);background:rgba(255,255,255,.45)}
   .eyebrow .dot{display:none}
   .qq-collab-badge{width:100%;max-width:430px;border-radius:22px;padding:8px 10px;gap:9px}
   .qq-collab-ico{width:36px;height:36px}.qq-collab-tag{display:none}
-  .qq-meadow{height:auto;min-height:0;display:flex;flex-direction:column;border-radius:24px}
-  .qq-meadow-art{position:relative;order:2;height:178px;width:100%;display:block}
-  .qq-meadow-copy{position:relative;order:1;left:auto;top:auto;width:auto;background:#F7FBF2;border:0;box-shadow:none;border-radius:0;padding:16px 18px 12px}
+  .qq-meadow{aspect-ratio:auto;display:flex;flex-direction:column;border-radius:24px}
+  .qq-meadow-img{position:relative;order:2;width:100%;height:auto;aspect-ratio:2321/1016;object-fit:cover}
+  .qq-meadow-copy{position:relative;order:1;left:auto;top:auto;transform:none;width:auto;background:#F7FBF2;border:0;box-shadow:none;border-radius:0;padding:16px 18px 12px}
   .qq-meadow-copy p{margin-top:5px;font-size:11.5px}
   .qq-meadow-tags{margin-top:8px}
   .stage{margin-top:34px}
@@ -714,53 +715,14 @@ footer{border-top-color:rgba(63,158,88,.18);background:rgba(255,255,255,.45)}
     </div>
 
 
-    <div class="qq-meadow reveal" aria-label="青青草原联动主题：羊羊伙伴全员到齐">
+    <div class="qq-meadow reveal" aria-label="青青草原联动主题主视觉：喜羊羊、灰太狼和羊羊伙伴在草原上奔跑">
+      <img class="qq-meadow-img" src="https://aka.doubaocdn.com/s/3iMMrQQfjk" alt="青青草原上，喜羊羊、灰太狼、美羊羊、懒羊羊、沸羊羊、暖羊羊和小灰灰一起奔跑">
       <div class="qq-meadow-copy">
         <span class="qq-meadow-kicker">SEEKONE × 青青草原</span>
-        <h3>羊羊伙伴，全员到齐。</h3>
-        <p>云朵白、夜空蓝、草原绿、星轨紫蓝。羊羊伙伴加入 SeekOne 官网，陪你查资料、写方案、做交付，把每件活干完。</p>
+        <h3>喜羊羊 × 灰太狼<br>全员到齐。</h3>
+        <p>蓝项圈金铃铛的喜羊羊、橙色补丁帽的灰太狼、粉蝴蝶结美羊羊、黄围巾懒羊羊、沸羊羊、暖羊羊和小灰灰，一起在青青草原开工。</p>
         <div class="qq-meadow-tags"><span>云朵白</span><span>夜空蓝</span><span>草原绿</span><span>星轨紫蓝</span></div>
       </div>
-      <svg class="qq-meadow-art" viewBox="0 0 1180 320" preserveAspectRatio="xMidYMax slice" role="img" aria-label="青青草原上，羊羊伙伴在草坡上挥手、看电脑、拿文件">
-        <defs>
-          <linearGradient id="qqsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B8E8FF"/><stop offset=".62" stop-color="#EAF8FF"/><stop offset="1" stop-color="#F7F5EE"/></linearGradient>
-          <linearGradient id="qqhillA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A4DB8D"/><stop offset="1" stop-color="#6CC172"/></linearGradient>
-          <linearGradient id="qqhillB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#74C97A"/><stop offset="1" stop-color="#3F9E58"/></linearGradient>
-          <radialGradient id="qqsun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF3B0"/><stop offset=".62" stop-color="#FFD66B"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient>
-          <g id="qq-cloud"><ellipse cx="0" cy="0" rx="40" ry="18" fill="#fff" opacity=".92"/><circle cx="-18" cy="-8" r="20" fill="#fff" opacity=".94"/><circle cx="8" cy="-14" r="25" fill="#fff" opacity=".94"/><circle cx="28" cy="-2" r="17" fill="#fff" opacity=".92"/></g>
-          <g id="qq-sheep">
-            <ellipse cx="0" cy="0" rx="42" ry="31" fill="#FFFDF5" stroke="#E4E0D2" stroke-width="3"/>
-            <circle cx="-27" cy="-17" r="18" fill="#FFFDF5" stroke="#E4E0D2" stroke-width="3"/>
-            <circle cx="0" cy="-25" r="19" fill="#FFFDF5" stroke="#E4E0D2" stroke-width="3"/>
-            <circle cx="27" cy="-16" r="18" fill="#FFFDF5" stroke="#E4E0D2" stroke-width="3"/>
-            <circle cx="-29" cy="10" r="17" fill="#FFFDF5" stroke="#E4E0D2" stroke-width="3"/>
-            <circle cx="29" cy="10" r="17" fill="#FFFDF5" stroke="#E4E0D2" stroke-width="3"/>
-            <rect x="-24" y="24" width="9" height="20" rx="4.5" fill="#2B3A55"/><rect x="15" y="24" width="9" height="20" rx="4.5" fill="#2B3A55"/>
-          </g>
-          <g id="qq-head">
-            <path d="M-25 -11q-13-8-17 1 6 10 17 7M25 -11q13-8 17 1-6 10-17 7" fill="#F8E6C8" stroke="#D8C3A0" stroke-width="2.5"/>
-            <ellipse cx="0" cy="0" rx="22" ry="23" fill="#F8E6C8" stroke="#D8C3A0" stroke-width="3"/>
-            <path d="M-12-23q-4-10 5-11 8 1 7 10M12-23q4-10-5-11-8 1-7 10" fill="#FFF7E6" stroke="#D8C3A0" stroke-width="2.5"/>
-            <circle cx="-8" cy="-3" r="3" fill="#14264F"/><circle cx="8" cy="-3" r="3" fill="#14264F"/>
-            <path d="M-5 6q5 5 10 0" stroke="#B96A56" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-            <circle cx="-15" cy="5" r="3.5" fill="#FFB4C2" opacity=".7"/><circle cx="15" cy="5" r="3.5" fill="#FFB4C2" opacity=".7"/>
-          </g>
-        </defs>
-        <rect width="1180" height="320" fill="url(#qqsky)"/>
-        <circle cx="1060" cy="54" r="80" fill="url(#qqsun)"/><circle cx="1060" cy="54" r="34" fill="#FFD66B"/>
-        <use href="#qq-cloud" x="470" y="54"/><use href="#qq-cloud" x="760" y="38" transform="scale(.82)"/><use href="#qq-cloud" x="115" y="48" transform="scale(.7)"/>
-        <path d="M0 220Q140 150 300 198T620 204T930 178T1180 198V320H0Z" fill="url(#qqhillA)"/>
-        <path d="M0 256Q180 204 390 244T760 236T1180 250V320H0Z" fill="url(#qqhillB)"/>
-        <path d="M0 286Q220 252 450 282T860 278T1180 286V320H0Z" fill="#3F9E58" opacity=".72"/>
-        <g stroke="#FFF7E6" stroke-width="5" stroke-linecap="round" opacity=".9"><path d="M720 266v-36M752 264v-36M784 262v-36"/><path d="M704 244h96M704 256h96"/></g>
-        <g fill="#FFD66B"><circle cx="540" cy="272" r="4"/><circle cx="566" cy="288" r="3.5"/><circle cx="1136" cy="286" r="4"/><circle cx="884" cy="298" r="3.5"/></g>
-        <g fill="#FFFDF5"><circle cx="540" cy="272" r="1.7"/><circle cx="566" cy="288" r="1.5"/><circle cx="1136" cy="286" r="1.7"/><circle cx="884" cy="298" r="1.5"/></g>
-        <g transform="translate(650 208) scale(.88)"><use href="#qq-sheep"/><use href="#qq-head" x="35" y="-22"/><path d="M-16 22q20 13 42 0l5 15q-25 12-50 0z" fill="#5B6BF0"/><path d="M-22 32q-14 9-18 26" stroke="#5B6BF0" stroke-width="8" stroke-linecap="round" fill="none"/><path d="M38 16q24 4 32-12" stroke="#5B6BF0" stroke-width="8" stroke-linecap="round" fill="none"/></g>
-        <g transform="translate(830 226) scale(.82)"><use href="#qq-sheep"/><use href="#qq-head" x="-35" y="-20" transform="scale(-1 1)"/><path d="M-10-46q-6-14 8-14 12 0 12 12-10 2-20 2z" fill="#FF9BB5"/><circle cx="-3" cy="-47" r="5" fill="#FF7FA6"/><path d="M11-44q10-10 17-2-6 8-16 7z" fill="#FFB4C9"/></g>
-        <g transform="translate(990 214) scale(.9)"><use href="#qq-sheep"/><use href="#qq-head" x="-36" y="-22"/><path d="M-4-45q8-15 18-4-3 10-14 12z" fill="#58B76A"/><path d="M22 10q24 4 34-14" stroke="#14264F" stroke-width="7" stroke-linecap="round" fill="none"/><rect x="-26" y="28" width="52" height="38" rx="6" fill="#FFFFFF" stroke="#14264F" stroke-width="3"/><path d="M-14 40h28M-14 48h20" stroke="#7B8AA8" stroke-width="3" stroke-linecap="round"/></g>
-        <g transform="translate(1124 246) scale(.62)"><use href="#qq-sheep"/><use href="#qq-head" x="-33" y="-20"/><circle cx="0" cy="30" r="8" fill="#FFD66B" stroke="#E5B73D" stroke-width="2"/><path d="M0 38v8" stroke="#E5B73D" stroke-width="3"/></g>
-        <g transform="translate(594 250) scale(.55)"><use href="#qq-sheep"/><use href="#qq-head" x="-31" y="-19"/><path d="M2 26q6 10 12 0" stroke="#FF9BB5" stroke-width="5" fill="none"/></g>
-      </svg>
     </div>
     <div class="stage">
       <div class="stage-glow" aria-hidden="true"></div>
@@ -1131,7 +1093,7 @@ footer{border-top-color:rgba(63,158,88,.18);background:rgba(255,255,255,.45)}
       </details>
       <details class="reveal">
         <summary>官网的青青草原联动主题是什么？<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-        <div class="a">SeekOne 青青草原主题覆盖官网、安卓端、macOS 桌面端与 Windows 源码：云朵白、夜空蓝、草原绿、星轨紫蓝四色体系，配云朵、草坡与羊羊伙伴原创插画。手机端可在「设置」切换主题，macOS 顶栏主题按钮可循环切换。说明：当前角色与场景为 SeekOne 原创概念视觉；喜羊羊与灰太狼等版权角色的正式商业联名需以官方授权素材为准。</div>
+        <div class="a">SeekOne 青青草原主题覆盖官网、安卓端、macOS 桌面端与 Windows 源码：云朵白、夜空蓝、草原绿、星轨紫蓝四色体系，配云朵、草坡与喜羊羊、灰太狼等羊羊伙伴的主视觉插画。手机端可在「设置」切换主题，macOS 顶栏主题按钮可循环切换。说明：当前角色与场景为 SeekOne 制作的概念视觉；喜羊羊与灰太狼等版权角色的正式商业联名需以官方授权素材为准。</div>
       </details>
       <details class="reveal">
         <summary>怎么下载？支持哪些系统？<span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
