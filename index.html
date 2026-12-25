@@ -662,6 +662,200 @@ footer{border-top-color:rgba(63,158,88,.18);background:rgba(255,255,255,.45)}
 }
 </style>
 
+<style id="seekone-qq-redesign">
+/* ===== 官网新版设计 · 青青草原 × AI 工作台 ===== */
+.site-head{background:rgba(255,255,255,.72);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,255,255,.55);box-shadow:none}
+.site-head.scrolled{background:rgba(255,255,255,.92);box-shadow:0 14px 34px -28px rgba(20,38,79,.4)}
+.site-head .nav{height:70px}
+.site-head .logo{gap:10px;font-size:19px;font-weight:800;color:#122750;letter-spacing:-.02em}
+.site-head .logo-mark{width:36px;height:36px;border-radius:10px;overflow:hidden;background:#0B1533;box-shadow:0 5px 14px -5px rgba(20,38,79,.55);display:grid;place-items:center}
+.site-head .logo-mark img,.foot-brand .logo-mark img{width:100%;height:100%;object-fit:cover;display:block}
+.foot-brand .logo-mark{overflow:hidden;border-radius:9px;background:#0B1533}
+.site-head .nav-links{gap:25px;font-size:13.5px;font-weight:600}
+.site-head .nav-links a{color:#243B62}
+.site-head .nav-links a:hover{color:#237C4F}
+.site-head .nav-links a::after{background:linear-gradient(90deg,#2F9E63,#3D8BDA)}
+.site-head .nav-update{color:#237C4F}
+.site-head .nav-right .btn-dark{height:38px;padding:0 18px;font-size:13px;box-shadow:0 10px 22px -12px rgba(47,158,99,.75)}
+
+/* hero shell */
+.qq-hero{position:relative;padding:118px 0 30px;min-height:0;background:#BFE9FF;overflow:hidden;isolation:isolate}
+.qq-hero::before,.qq-hero::after{display:none!important}
+.qq-hero .wrap{max-width:1280px}
+.qq-hero-bg{position:absolute;inset:0;z-index:-2;overflow:hidden}
+.qq-hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 46%;display:block;transform:scale(1.015)}
+.qq-hero-bg::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(90deg,rgba(248,252,255,.96) 0%,rgba(248,252,255,.90) 24%,rgba(248,252,255,.64) 40%,rgba(248,252,255,.10) 58%,transparent 72%),
+  linear-gradient(180deg,rgba(255,255,255,.30) 0%,transparent 20%)}
+.qq-hero-wrap{position:relative;z-index:2;min-height:650px}
+.qq-hero-copy{position:relative;z-index:4;width:54%;max-width:700px;margin:0;padding:26px 0 18px;text-align:left}
+.qq-hero .qq-collab-badge{display:inline-flex;width:auto;align-items:center;gap:8px;margin:0 0 18px;padding:6px 12px 6px 7px;border-radius:999px;background:rgba(255,255,255,.92);border:1.5px solid rgba(63,158,88,.32);box-shadow:0 12px 26px -20px rgba(20,38,79,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.qq-hero .qq-collab-ico{width:48px;height:30px;animation:none;background:none;box-shadow:none;display:flex;align-items:center}
+.qq-hero .qq-collab-ico img{width:28px;height:28px;border-radius:50%;object-fit:cover;border:2px solid #fff;background:#EAF8DD;box-shadow:0 4px 10px -4px rgba(20,38,79,.5)}
+.qq-hero .qq-collab-ico img+img{margin-left:-9px}
+.qq-hero .qq-collab-pill{font-size:12.5px;font-weight:700;color:#17345C;letter-spacing:.01em;white-space:nowrap}
+.qq-hero .qq-collab-tag{font-size:10px;padding:4px 8px;margin-left:1px;background:linear-gradient(135deg,#2F9E63,#58B76A)}
+.qq-hero .qq-collab-txt{display:none}
+.qq-hero h1{margin:0;text-align:left;font-size:clamp(36px,2.9vw,46px);line-height:1.14;letter-spacing:-.045em;font-weight:800;color:#0E224E;text-shadow:none;white-space:nowrap}
+.qq-hero h1 .grad{background:linear-gradient(100deg,#1F8F58 0%,#45AE73 42%,#3678D8 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.qq-hero h1 br.qq-d{display:none}
+.qq-hero .hero-sub{margin:18px 0 0;max-width:440px;text-align:left;font-size:15.5px;line-height:1.8;color:#2E4668;font-weight:450}
+.qq-hero .hero-cta{justify-content:flex-start;gap:12px;margin-top:24px}
+.qq-hero .hero-cta .btn{height:48px;padding:0 22px;font-size:14px;border-radius:999px}
+.qq-hero .hero-cta .btn-dark{background:linear-gradient(135deg,#2F9E63 0%,#58B76A 58%,#3D8BDA 100%);box-shadow:0 14px 28px -14px rgba(47,158,99,.75)}
+.qq-hero .hero-cta .btn-ghost{background:rgba(255,255,255,.92);border:1.5px solid rgba(255,255,255,.95);color:#14264F;box-shadow:0 10px 24px -18px rgba(20,38,79,.45)}
+.qq-hero-meta{display:flex;align-items:center;justify-content:flex-start;gap:10px 15px;flex-wrap:wrap;margin-top:18px;font-size:11.5px;color:#3D5679;font-weight:550}
+.qq-hero-meta span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.qq-hero-meta span::before{content:"";width:12px;height:12px;border-radius:50%;background:#E4F3DD url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232F855A' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12.5 4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/9px no-repeat;flex:0 0 auto}
+.qq-hero-status{display:flex;align-items:center;justify-content:flex-start;gap:12px;flex-wrap:wrap;margin-top:14px}
+.qq-hero .hero-update{margin-top:0;background:rgba(255,255,255,.74);border:1px solid rgba(20,38,79,.1);color:#364E70}
+.qq-hero .hero-update:hover{background:#fff;border-color:rgba(63,158,88,.4)}
+.qq-hero .hero-update svg{color:#2F855A}
+.qq-status-note{font-size:11px;color:#5A7190}
+
+/* product window + characters */
+.qq-hero-scene{position:absolute;z-index:2;right:-42px;top:2px;width:55%;height:690px;pointer-events:none}
+.qq-window{position:absolute;right:66px;top:5px;width:78%;max-width:570px;z-index:1;border-radius:22px;border:3px solid rgba(255,255,255,.88);background:#fff;box-shadow:0 30px 70px -28px rgba(12,42,84,.5),0 10px 26px -16px rgba(12,42,84,.25);overflow:hidden;pointer-events:auto}
+.qq-window .win-top{height:34px;padding:0 11px;gap:8px;background:#F8FBFF;border-bottom:1px solid rgba(20,38,79,.07)}
+.qq-window .win-dots{gap:5px}.qq-window .win-dots i{width:8px;height:8px}
+.qq-window .win-url{height:21px;max-width:200px;font-size:9px;border-radius:7px;background:#EEF4FA;color:#58708F;gap:4px}
+.qq-window .win-url svg{width:9px;height:9px}
+.qq-window .win-body{grid-template-columns:112px 1fr;min-height:0}
+.qq-window .side{display:flex!important;padding:10px 7px;gap:2px;background:linear-gradient(180deg,#0E2048 0%,#172F61 58%,#1D3B79 100%);border-right:0}
+.qq-window .side-logo{font-size:11.5px;padding:1px 4px 8px;gap:6px}
+.qq-window .side-logo .logo-mark{width:20px;height:20px;border-radius:6px;background:linear-gradient(135deg,#2F6BFF,#6C5CE7)}
+.qq-window .side-logo .logo-mark svg{width:11px;height:11px}
+.qq-window .side-item{font-size:9.5px;padding:5px 6px;gap:6px;border-radius:7px;color:#C6D3EA}
+.qq-window .side-item svg{width:11px;height:11px}
+.qq-window .side-item.active{background:linear-gradient(135deg,#58B76A,#4E8BE8);color:#fff;padding:5px 6px;border:0;box-shadow:0 6px 12px -6px rgba(30,60,120,.5)}
+.qq-window .side-label{font-size:8px;padding:8px 6px 3px;color:#8FA3C4}
+.qq-window .qq-side-sub{font-size:8.5px;color:#B7C6E0;font-weight:400!important;padding:4px 6px}
+.qq-window .side-note{display:none}
+.qq-window .main{padding:13px 15px 14px;background:linear-gradient(180deg,#FFFFFF 0%,#F9FCFF 100%)}
+.qq-window .main-greet{font-size:9.5px;color:#6D82A0;gap:5px}
+.qq-window .main-greet b{font-size:12px;color:#14264F}
+.qq-window .main h3{font-size:19px;margin-top:2px;color:#14264F}
+.qq-window .composer{margin-top:8px;padding:8px 9px 7px;border-radius:11px;border:1px solid rgba(63,158,88,.24);box-shadow:0 8px 20px -16px rgba(20,38,79,.4)}
+.qq-window .composer-text{font-size:10px;min-height:16px;color:#70839D}
+.qq-window .composer-chips{gap:4px;margin-top:6px}
+.qq-window .chip{height:20px;padding:0 7px;font-size:8.5px;border-radius:999px}
+.qq-window .chip.on{background:#E7F3DF;border-color:#BCE0B4;color:#297349}
+.qq-window .composer-send{width:22px;height:22px;background:linear-gradient(135deg,#2F9E63,#58B76A)}
+.qq-window .composer-send svg{width:10px;height:10px}
+.qq-window .task{margin-top:9px;padding:9px 10px;border-radius:12px;background:#F1F8EC;border-color:rgba(63,158,88,.18)}
+.qq-window .task-head{gap:6px}
+.qq-window .task-title{font-size:10px;gap:5px;color:#14264F}
+.qq-window .task-ico{width:16px;height:16px;border-radius:5px;background:linear-gradient(135deg,#2F9E63,#4E8BE8)}
+.qq-window .task-ico svg{width:8px;height:8px}
+.qq-window .task-state{font-size:8px;padding:2px 6px;background:#DDF1D8;color:#22794A}
+.qq-window .task-name{font-size:8.5px;margin-top:2px;color:#657B96}
+.qq-window .task-steps{gap:4px;margin-top:7px}
+.qq-window .tstep{font-size:8px;padding:2px 5px;border-radius:6px;gap:0;background:#fff;border-color:rgba(20,38,79,.08)}
+.qq-window .qq-step-now{background:#E4F3DD;border-color:#A8DDA8;color:#2F855A}
+.qq-window .task-files{gap:5px;margin-top:7px}
+.qq-window .tfile{font-size:8.5px;padding:4px 6px;border-radius:7px;gap:4px;background:#fff}
+.qq-window .tfile i{width:13px;height:13px;font-size:6.5px;border-radius:4px}
+.qq-characters{position:absolute;right:-66px;bottom:-54px;width:100%;max-width:780px;height:auto;z-index:3;display:block;filter:drop-shadow(0 24px 26px rgba(12,42,84,.28));animation:qqFloat 6s ease-in-out infinite;pointer-events:none}
+@keyframes qqFloat{50%{transform:translateY(-7px)}}
+
+/* quick feature cards */
+.qq-quickcards{position:relative;z-index:5;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.qq-qcard{position:relative;display:flex;align-items:center;gap:12px;min-height:84px;padding:14px 16px;border-radius:20px;background:rgba(255,255,255,.94);border:1.5px solid rgba(255,255,255,.95);box-shadow:0 20px 44px -28px rgba(16,48,84,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);overflow:hidden;transition:transform .25s,box-shadow .25s}
+.qq-qcard:hover{transform:translateY(-3px);box-shadow:0 26px 46px -28px rgba(16,48,84,.5)}
+.qq-qcard::after{content:"";position:absolute;right:-26px;bottom:-30px;width:104px;height:104px;border-radius:50%;background:radial-gradient(circle,rgba(88,183,106,.16),transparent 70%);pointer-events:none}
+.qq-qico{width:44px;height:44px;border-radius:14px;background:linear-gradient(145deg,#2F9E63,#58B76A);color:#fff;display:grid;place-items:center;flex:0 0 auto;box-shadow:0 9px 18px -9px rgba(47,158,99,.7)}
+.qq-qico svg{width:22px;height:22px}
+.qq-qico-blue{background:linear-gradient(145deg,#3B7FE0,#63A4FF);box-shadow:0 9px 18px -9px rgba(59,127,224,.7)}
+.qq-qico-violet{background:linear-gradient(145deg,#686DF0,#9B8CFF);box-shadow:0 9px 18px -9px rgba(104,109,240,.7)}
+.qq-qtxt{min-width:0;text-align:left}
+.qq-qtxt b{display:block;font-size:15px;font-weight:750;color:#14264F;letter-spacing:-.01em;white-space:nowrap}
+.qq-qtxt p{font-size:11.5px;color:#637792;margin-top:3px;white-space:nowrap}
+.qq-qtag{margin-left:auto;font-size:10px;font-weight:700;color:#2F855A;background:#E7F4DF;border-radius:999px;padding:4px 8px;white-space:nowrap}
+.qq-tag-blue{color:#3563B8;background:#E7F0FF}
+.qq-tag-violet{color:#544AC9;background:#EEEDFF}
+
+@media (max-width:1100px){
+  .qq-hero{padding-top:104px}
+  .qq-hero-copy{width:56%}
+  .qq-hero h1{font-size:clamp(32px,3.4vw,40px)}
+  .qq-hero .hero-sub{font-size:14px;max-width:400px}
+  .qq-hero-scene{right:-28px;width:53%;height:610px}
+  .qq-window{right:34px;width:84%}
+  .qq-characters{right:-36px;width:105%}
+  .qq-qtxt b{font-size:14px}.qq-qtxt p{font-size:10.5px}
+  .qq-qtag{display:none}
+}
+
+@media (max-width:900px){
+  .qq-hero{padding:94px 0 24px;background:#B8E8FF}
+  .qq-hero-bg img{object-position:63% bottom}
+  .qq-hero-bg::after{background:
+    linear-gradient(180deg,rgba(250,253,255,.95) 0%,rgba(250,253,255,.88) 26%,rgba(250,253,255,.60) 46%,rgba(250,253,255,.14) 66%,transparent 84%)}
+  .qq-hero-wrap{display:flex;flex-direction:column;min-height:0}
+  .qq-hero .qq-hero-copy{display:block!important;order:initial!important;width:100%;max-width:none;text-align:center;padding:8px 4px 0}
+  .qq-hero .qq-collab-badge{margin:0 auto 16px}
+  .qq-hero h1{text-align:center;font-size:clamp(31px,5vw,42px);white-space:normal}
+  .qq-hero h1 br.qq-d{display:inline}
+  .qq-hero .hero-sub{margin:16px auto 0;max-width:480px;text-align:center;font-size:14px;line-height:1.72}
+  .qq-hero .hero-cta{justify-content:center;margin-top:20px}
+  .qq-hero-meta{justify-content:center}
+  .qq-hero-status{justify-content:center;margin-top:12px}
+  .qq-hero-scene{position:relative;order:2;right:auto;top:auto;width:100%;height:auto;margin-top:20px;display:flex;flex-direction:column;align-items:center;pointer-events:auto}
+  .qq-window{position:relative;right:auto;top:auto;width:min(100%,540px);max-width:none}
+  .qq-characters{position:relative;right:auto;bottom:auto;width:min(98%,540px);max-width:none;margin-top:-38px;z-index:3}
+  .qq-quickcards{grid-template-columns:1fr;gap:10px;margin-top:16px;padding:0 18px}
+  .qq-qcard{min-height:70px;padding:11px 14px;border-radius:17px}
+  .qq-qcard::after{display:none}
+  .qq-qtag{display:inline-flex}
+}
+
+@media (max-width:600px){
+  .qq-hero{padding:84px 0 20px}
+  .qq-hero .wrap.qq-hero-wrap{width:100%;padding:0 18px}
+  .qq-hero .qq-collab-badge{margin-bottom:14px;padding:5px 11px 5px 6px;gap:7px}
+  .qq-hero .qq-collab-ico{width:44px;height:27px}
+  .qq-hero .qq-collab-ico img{width:25px;height:25px}
+  .qq-hero .qq-collab-ico img+img{margin-left:-8px}
+  .qq-hero .qq-collab-pill{font-size:11.5px}
+  .qq-hero .qq-collab-tag{font-size:9px;padding:3px 6px}
+  .qq-hero h1{font-size:33px;line-height:1.15;letter-spacing:-.045em}
+  .qq-hero .hero-sub{font-size:13px;line-height:1.7;padding:0 2px}
+  .qq-hero .hero-cta{gap:10px;margin-top:18px}
+  .qq-hero .hero-cta .btn{height:44px;padding:0 17px;font-size:12.5px}
+  .qq-hero-meta{gap:7px 11px;font-size:10.5px;margin-top:14px}
+  .qq-hero-meta span::before{width:11px;height:11px}
+  .qq-hero-status{gap:9px;margin-top:10px}
+  .qq-hero .hero-update{padding:5px 10px;font-size:11px}
+  .qq-status-note{font-size:10px}
+  .qq-hero-scene{margin-top:16px}
+  .qq-window{width:100%}
+  .qq-window .win-body{grid-template-columns:86px 1fr}
+  .qq-window .side{padding:8px 5px}
+  .qq-window .side-logo{font-size:10px;padding-bottom:5px}
+  .qq-window .side-item{font-size:8.5px;padding:4px 4px;gap:4px}
+  .qq-window .side-item.active{padding:4px 4px}
+  .qq-window .side-item svg{width:10px;height:10px}
+  .qq-window .side-label,.qq-window .qq-side-sub{display:none}
+  .qq-window .main{padding:11px 10px 12px}
+  .qq-window .main-greet{font-size:8.5px}
+  .qq-window .main-greet b{font-size:11px}
+  .qq-window .main h3{font-size:16px}
+  .qq-window .composer-text{font-size:9px}
+  .qq-window .composer-chips .chip:nth-child(3){display:none}
+  .qq-window .task-steps,.qq-window .task-name{display:none}
+  .qq-window .task{margin-top:8px;padding:8px}
+  .qq-window .task-title{font-size:9px}
+  .qq-window .task-state{font-size:7.5px}
+  .qq-window .tfile{font-size:8px;padding:3px 5px}
+  .qq-characters{width:100%;margin-top:-22px}
+  .qq-quickcards{padding:0 18px;margin-top:14px;gap:9px}
+  .qq-qcard{min-height:64px;padding:10px 12px;gap:10px;border-radius:16px}
+  .qq-qico{width:37px;height:37px;border-radius:11px}.qq-qico svg{width:18px;height:18px}
+  .qq-qtxt b{font-size:13px}.qq-qtxt p{font-size:10px}
+  .qq-qtag{font-size:9px;padding:3px 6px}
+}
+</style>
+
 </head>
 <body>
 <a class="skip" href="#main">跳到主要内容</a>
@@ -669,7 +863,7 @@ footer{border-top-color:rgba(63,158,88,.18);background:rgba(255,255,255,.45)}
 <header class="site-head" id="siteHead">
   <div class="wrap nav">
     <a class="logo" href="#top" aria-label="SeekOne 首页">
-      <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3.2c.72 4.1 2.1 5.48 6.2 6.2-4.1.72-5.48 2.1-6.2 6.2-.72-4.1-2.1-5.48-6.2-6.2 4.1-.72 5.48-2.1 6.2-6.2z" fill="#fff"/><circle cx="17.6" cy="17.6" r="1.6" fill="#fff" fill-opacity=".9"/></svg></span>
+      <span class="logo-mark"><img src="https://aka.doubaocdn.com/s/JWRaxVsYR9" alt=""></span>
       <span>SeekOne</span>
     </a>
     <nav class="nav-links" aria-label="主导航">
@@ -691,23 +885,17 @@ footer{border-top-color:rgba(63,158,88,.18);background:rgba(255,255,255,.45)}
 </header>
 
 <main id="main">
-<section class="hero" id="top">
-  <div class="wrap">
-    <div class="hero-copy">
+<section class="hero qq-hero" id="top">
+  <div class="qq-hero-bg" aria-hidden="true"><img src="https://aka.doubaocdn.com/s/n0GRBSR6cx" alt=""></div>
+  <div class="wrap qq-hero-wrap">
+    <div class="qq-hero-copy">
       <div class="qq-collab-badge">
         <span class="qq-collab-ico" aria-hidden="true"><img src="https://aka.doubaocdn.com/s/DvZQX07unD" alt=""><img src="https://aka.doubaocdn.com/s/LMbAQBzrbT" alt=""></span>
-        <div class="qq-collab-txt">
-          <b>青青草原 · 喜羊羊 × 灰太狼联动主题</b>
-          <span>官网整站联动 · 云朵白 × 夜空蓝 × 草原绿 × 星轨紫蓝</span>
-        </div>
+        <span class="qq-collab-pill">青青草原 · 联动主题</span>
         <span class="qq-collab-tag">联动中</span>
       </div>
-      <span class="eyebrow"><span class="dot"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3.2c.72 4.1 2.1 5.48 6.2 6.2-4.1.72-5.48 2.1-6.2 6.2-.72-4.1-2.1-5.48-6.2-6.2 4.1-.72 5.48-2.1 6.2-6.2z" fill="#fff"/></svg></span><b>SeekOne 9.5.2</b> 青青草原联动主题 · 羊羊伙伴全勤开工 · <b>macOS 2.7.1</b></span>
-      <h1>
-        <span class="line">不只是聊天。</span>
-        <span class="line">是<span class="grad">能替你干活</span>的<br class="m"> AI 工作台。</span>
-      </h1>
-      <p class="hero-sub">把对话、联网搜索、深度研究、文件交付、手机操控与电脑接管装进同一个界面。Android、Windows、macOS、网页版四端同源，装好就能用。</p>
+      <h1>不只是聊天。<br>是<span class="grad">能替你干活</span>的<br class="qq-d"> AI 工作台。</h1>
+      <p class="hero-sub">SeekOne 连接知识、工具与团队，帮你思考、规划、执行，让每一个想法，都有落地的结果。</p>
       <div class="hero-cta">
         <a class="btn btn-dark" href="#download">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
@@ -718,33 +906,21 @@ footer{border-top-color:rgba(63,158,88,.18);background:rgba(255,255,255,.45)}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
         </a>
       </div>
-      <div class="hero-meta">
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17l9-10"/></svg>Android 8.0+</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17l9-10"/></svg>Windows 10 / 11</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17l9-10"/></svg>macOS 13+ 原生 App</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17l9-10"/></svg>网页版免安装</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17l9-10"/></svg>已签名 APK · 免费使用</span>
+      <div class="qq-hero-meta">
+        <span>Android 8.0+</span><span>Windows</span><span>macOS 13+</span><span>网页版</span>
       </div>
-      <button type="button" class="hero-update" data-check-update><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 5v6h-6"/></svg>检查更新 <span>当前 v9.5.2</span></button>
-    </div>
-
-
-    <div class="qq-meadow reveal" aria-label="青青草原联动主题主视觉：喜羊羊、灰太狼和羊羊伙伴在草原上奔跑">
-      <img class="qq-meadow-img" src="https://aka.doubaocdn.com/s/QyBfcV7Nz3" alt="青青草原上，喜羊羊、灰太狼、美羊羊、懒羊羊、沸羊羊、暖羊羊和小灰灰一起奔跑">
-      <div class="qq-meadow-copy">
-        <span class="qq-meadow-kicker">SEEKONE × 青青草原</span>
-        <h3>喜羊羊 × 灰太狼<br>全员到齐。</h3>
-        <p>蓝项圈金铃铛的喜羊羊、橙色补丁帽的灰太狼、粉蝴蝶结美羊羊、黄围巾懒羊羊、沸羊羊、暖羊羊和小灰灰，一起在青青草原开工。</p>
-        <div class="qq-meadow-tags"><span>云朵白</span><span>夜空蓝</span><span>草原绿</span><span>星轨紫蓝</span></div>
+      <div class="qq-hero-status">
+        <button type="button" class="hero-update" data-check-update><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 5v6h-6"/></svg>检查更新 <span>当前 v9.5.2</span></button>
+        <span class="qq-status-note">已签名 APK · 免费使用</span>
       </div>
     </div>
-    <div class="stage">
-      <div class="stage-glow" aria-hidden="true"></div>
-      <div class="window" role="img" aria-label="SeekOne 工作台界面示意：输入任务后自动拆解步骤并交付 PPT、Excel 与 PDF 文件">
+
+    <div class="qq-hero-scene">
+      <div class="window qq-window" role="img" aria-label="SeekOne 工作台界面示意：输入任务后自动拆解步骤并交付 PPT、Excel 与 PDF 文件">
         <div class="win-top">
           <span class="win-dots"><i></i><i></i><i></i></span>
           <span class="win-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg>SeekOne · 个人 AI 工作台</span>
-          <span style="width:46px"></span>
+          <span style="width:38px"></span>
         </div>
         <div class="win-body">
           <aside class="side">
@@ -755,19 +931,19 @@ footer{border-top-color:rgba(63,158,88,.18);background:rgba(255,255,255,.45)}
             <div class="side-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 18h2"/></svg>手机操控</div>
             <div class="side-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>电脑接管</div>
             <div class="side-label">最近任务</div>
-            <div class="side-item" style="font-weight:400;color:#77777F"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/></svg>季度方案整理</div>
-            <div class="side-item" style="font-weight:400;color:#77777F"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/></svg>竞品调研报告</div>
-            <div class="side-note"><i></i>9.5.2 · 青青草原主题 · 回答质量升级</div>
+            <div class="side-item qq-side-sub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/></svg>季度方案整理</div>
+            <div class="side-item qq-side-sub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/></svg>竞品调研报告</div>
+            <div class="side-note"><i></i>9.5.2 · 回答质量升级</div>
           </aside>
           <div class="main">
-            <div class="main-greet"><b>下午好，老板</b><span>·</span><span>SeekOne 已就绪</span></div>
+            <div class="main-greet"><b>你好，草原小羊</b><span>·</span><span>SeekOne 已就绪</span></div>
             <h3>今天想完成什么？</h3>
             <div class="composer">
-              <div class="composer-text">帮我整理本季度销售数据，做一份汇报 PPT 和 Excel 汇总表<span class="caret"></span></div>
+              <div class="composer-text">帮我整理本季度销售数据，做一份汇报 PPT<span class="caret"></span></div>
               <div class="composer-chips">
-                <span class="chip on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 14 9l5.5 2-5.5 2-2 5.5-2-5.5L4.5 11 10 9z"/></svg>深度思考</span>
-                <span class="chip on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.8 2.9 2.8 14.1 0 17M12 3.5c-2.8 2.9-2.8 14.1 0 17"/></svg>联网搜索</span>
-                <span class="chip on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="16" height="13" rx="2.5"/><path d="M9 7V4.5h6V7"/></svg>Work 模式</span>
+                <span class="chip on">深度思考</span>
+                <span class="chip on">联网搜索</span>
+                <span class="chip on">Work 模式</span>
                 <span class="composer-send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="m6 11 6-6 6 6"/></svg></span>
               </div>
             </div>
@@ -780,45 +956,41 @@ footer{border-top-color:rgba(63,158,88,.18);background:rgba(255,255,255,.45)}
                 <span class="task-state"><i></i>3 / 4 已完成</span>
               </div>
               <div class="task-steps">
-                <span class="tstep"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>读取数据</span>
-                <span class="tstep"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>分析汇总</span>
-                <span class="tstep"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>撰写大纲</span>
-                <span class="tstep" style="border-color:#A8DDA8;color:#2F855A;background:#E7F3DF"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 2"/></svg>生成交付文件</span>
+                <span class="tstep">读取数据</span>
+                <span class="tstep">分析汇总</span>
+                <span class="tstep">撰写大纲</span>
+                <span class="tstep qq-step-now">生成交付文件</span>
               </div>
               <div class="task-files">
                 <span class="tfile p"><i>P</i>季度销售汇报.pptx</span>
                 <span class="tfile x"><i>X</i>销售数据汇总.xlsx</span>
-                <span class="tfile p2"><i>D</i>分析摘要.pdf</span>
               </div>
             </div>
           </div>
         </div>
       </div>
-      <div class="float float-phone" aria-hidden="true">
-        <div class="f-head"><span class="f-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 18h2"/></svg></span>手机操控</div>
-        <div class="f-card">“打开地图，导航到公司”</div>
-        <div class="f-actions">
-          <span class="f-act"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>打开地图 App</span>
-          <span class="f-act"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>搜索目的地并导航</span>
-          <span class="f-act"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>截图校验，已完成</span>
-        </div>
-      </div>
-      <div class="float float-voice" aria-hidden="true">
-        <div class="f-head"><span class="f-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg></span>实时语音 · 连续对话</div>
-        <div class="wave" aria-hidden="true"><i style="height:40%;animation-delay:0s"></i><i style="height:72%;animation-delay:.08s"></i><i style="height:100%;animation-delay:.16s"></i><i style="height:56%;animation-delay:.24s"></i><i style="height:84%;animation-delay:.32s"></i><i style="height:44%;animation-delay:.4s"></i><i style="height:66%;animation-delay:.48s"></i><i style="height:30%;animation-delay:.56s"></i><i style="height:52%;animation-delay:.64s"></i><i style="height:76%;animation-delay:.72s"></i><i style="height:38%;animation-delay:.8s"></i></div>
-        <div class="voice-row"><i></i>正在聆听，随时可打断</div>
-      </div>
+      <img class="qq-characters" src="https://aka.doubaocdn.com/s/sN9CstO52k" alt="喜羊羊、灰太狼、美羊羊、懒羊羊、沸羊羊、暖羊羊和小灰灰一起奔跑">
     </div>
+  </div>
 
-    <div class="trust reveal">
-      <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.4 3.1 7.9 7.5 9.5 4.4-1.6 7.5-5.1 7.5-9.5V6L12 3z"/></svg>模型密钥只留服务端</span>
-      <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg>本地优先 · 云同步可选</span>
-      <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 14 9l5.5 2-5.5 2-2 5.5-2-5.5L4.5 11 10 9z"/></svg>四端同源</span>
-      <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17l9-10"/></svg>免费使用 · 开箱即用</span>
+  <div class="wrap qq-quickcards">
+    <div class="qq-qcard">
+      <span class="qq-qico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+      <div class="qq-qtxt"><b>Work 工作模式</b><p>专注执行，高效完成任务</p></div>
+      <span class="qq-qtag">自动交付</span>
+    </div>
+    <div class="qq-qcard">
+      <span class="qq-qico qq-qico-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"/><path d="m20 20-3.5-3.5"/></svg></span>
+      <div class="qq-qtxt"><b>深度研究</b><p>联网检索，洞察更全面</p></div>
+      <span class="qq-qtag qq-tag-blue">多源核验</span>
+    </div>
+    <div class="qq-qcard">
+      <span class="qq-qico qq-qico-violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 18h2"/></svg></span>
+      <div class="qq-qtxt"><b>手机操控</b><p>随时响应，掌控进度</p></div>
+      <span class="qq-qtag qq-tag-violet">真实执行</span>
     </div>
   </div>
 </section>
-
 
 <section class="sec" id="film" style="padding-top:26px">
   <div class="wrap">
@@ -1157,7 +1329,7 @@ footer{border-top-color:rgba(63,158,88,.18);background:rgba(255,255,255,.45)}
     <div class="foot-grid">
       <div class="foot-brand">
         <a class="logo" href="#top">
-          <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3.2c.72 4.1 2.1 5.48 6.2 6.2-4.1.72-5.48 2.1-6.2 6.2-.72-4.1-2.1-5.48-6.2-6.2 4.1-.72 5.48-2.1 6.2-6.2z" fill="#fff"/><circle cx="17.6" cy="17.6" r="1.6" fill="#fff" fill-opacity=".9"/></svg></span>
+          <span class="logo-mark"><img src="https://aka.doubaocdn.com/s/JWRaxVsYR9" alt=""></span>
           <span>SeekOne</span>
         </a>
         <p>能替你干活的个人 AI 工作台。本地优先，四端同源，独立开发产品。</p>
