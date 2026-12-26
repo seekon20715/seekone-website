@@ -8,7 +8,7 @@
 
 安卓 / Windows / 网页版 · 三端同源 · 免费下载使用
 
-[**官网下载**](https://seekon20715.github.io/seekone-website/) · [安卓 APK v9.9.1](https://aka.doubaocdn.com/s/gwaNGwdZiL) · [GitHub Release](https://github.com/seekon20715/seekone-website/releases/tag/v9.9.1) · [品牌片 16:9 官网版](https://seekon20715.github.io/seekone-website/promo/seekone-brand-1080p.mp4) · [竖屏版 9:16](https://seekon20715.github.io/seekone-website/promo/seekone-demo.mp4) · [Windows v2.6.2](https://aka.doubaocdn.com/s/tggChpgtCU) · [在线网页版](https://ocnmrqaz6ch5.doubao.link/app/app_17mbzxt1mxr?v=9.9.1-43da5a5b)
+[**官网下载**](https://seekon20715.github.io/seekone-website/) · [安卓 APK v9.9.2](https://aka.doubaocdn.com/s/EdaVuCpOd5) · [GitHub Release](https://github.com/seekon20715/seekone-website/releases/tag/v9.9.2) · [品牌片 16:9 官网版](https://seekon20715.github.io/seekone-website/promo/seekone-brand-1080p.mp4) · [竖屏版 9:16](https://seekon20715.github.io/seekone-website/promo/seekone-demo.mp4) · [Windows v2.6.2](https://aka.doubaocdn.com/s/tggChpgtCU) · [在线网页版](https://ocnmrqaz6ch5.doubao.link/app/app_17mbzxt1mxr?v=9.9.2-b0222d04)
 
 </div>
 
@@ -41,15 +41,15 @@ SeekOne 把「听懂需求」到「把事做完」塞进同一个界面：自己
 
 | 平台 | 版本 | 说明 |
 |---|---|---|
-| **Android** | v9.9.1（versionCode 119） | 已签名 APK，Android 8.0+，约 315 MB，内置 229MB 离线语音：[官方下载](https://aka.doubaocdn.com/s/gwaNGwdZiL) / [小米渠道](https://aka.doubaocdn.com/s/1ZeJyvyCB7) |
+| **Android** | v9.9.2（versionCode 120） | 已签名 APK，Android 8.0+，约 315 MB，内置 229MB 离线语音：[官方下载](https://aka.doubaocdn.com/s/EdaVuCpOd5) / [小米渠道](https://aka.doubaocdn.com/s/bkoVFgm6kY) |
 | **Windows** | v2.6.2（versionCode 262） | Windows 10 / 11 x64，在线更新版：[下载](https://aka.doubaocdn.com/s/tggChpgtCU) |
-| **网页版** | 在线最新 | 免安装，浏览器直达：[打开](https://ocnmrqaz6ch5.doubao.link/app/app_17mbzxt1mxr?v=9.9.1-43da5a5b) |
+| **网页版** | 在线最新 | 免安装，浏览器直达：[打开](https://ocnmrqaz6ch5.doubao.link/app/app_17mbzxt1mxr?v=9.9.2-b0222d04) |
 | **iPhone / iPad** | 网页版 | 暂未上架 App Store；Safari 打开网页版后「分享 → 添加到主屏幕」即可获得全屏 App 体验 |
 
 校验值（SHA-256）：
 
-- 安卓 APK（官方）：`99ccda559109d002d6d7f22fdbd1e52b4b41a56f9d70d4286fed87bf65938fc9`
-- 安卓 APK（小米渠道）：`22aef3c9392640daea09840f08aac0c302e37fc2bc8a38b91f403636af83fc3d`
+- 安卓 APK（官方）：`52bbbb0ba974221ff5af3d1fda7cf9a9827b4384153552168377a6510cf1119a`
+- 安卓 APK（小米渠道）：`ae9210aa2a8357fb901a236aa341040ef40e20be321b7335e97a02005f185243`
 - Windows：`26ff11a4faf0033458ad4580c3d5f558b744fe4385acfdd176aca863616b7d93`
 
 ## 为什么是 SeekOne
